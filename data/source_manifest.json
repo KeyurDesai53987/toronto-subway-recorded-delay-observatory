@@ -1,0 +1,25 @@
+{
+  "dataset": "TTC Subway Delay Data",
+  "publisher": "Toronto Transit Commission",
+  "catalogue_url": "https://open.toronto.ca/dataset/ttc-subway-delay-data/",
+  "licence": "Open Government Licence - Toronto",
+  "licence_url": "https://open.toronto.ca/open-data-licence/",
+  "retrieved_at": "2026-08-13T00:00:00-04:00",
+  "analysis_window": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "resources": [
+    {
+      "path": "data/raw/ttc_subway_delays_since_2025.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/996cfe8d-fb35-40ce-b569-698d51fc683b/resource/0b6e5c52-e993-46d6-8d74-8602ee224457/download/ttc-subway-delay-data-since-2025.csv",
+      "sha256": "45fa481549f30f1684dff90e1bf5bca97c0082596e4d371bed0c014b50512f8d"
+    },
+    {
+      "path": "data/raw/code_descriptions.csv",
+      "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/996cfe8d-fb35-40ce-b569-698d51fc683b/resource/b2d8f5e0-0997-46b5-8abd-caa685a0290b/download/code-descriptions.csv",
+      "sha256": "30122b4eabf204ed5747fcff70cae41b748ec64e49007380166231d2abc2f45c"
+    }
+  ]
+}
+

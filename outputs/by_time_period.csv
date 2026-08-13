@@ -1,0 +1,6 @@
+time_period,records,positive_delay_records,recorded_delay_minutes,median_delay_minutes,p90_delay_minutes
+Midday (10-15),5613,1966,15675,0,6.0
+PM peak (15-19),5485,2126,15605,0,7.0
+Evening (19-24),5988,1968,15521,0.0,7.0
+AM peak (06-10),4727,1992,14303,0,7.0
+Overnight (00-06),3924,1043,9664,0.0,7.0

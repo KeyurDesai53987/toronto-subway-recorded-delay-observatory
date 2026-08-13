@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="759" viewBox="0 0 1100 759">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Stations with the most recorded delay minutes</text>
+<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Ranking uses TTC-recorded delay minutes, not estimated passenger impact.</text>
+<text x="315" y="126" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">EGLINTON STATION</text>
+<rect x="330" y="105" width="680.0" height="30" rx="4" fill="#dc2626"/>
+<text x="1019.0" y="126" font-family="Arial" font-size="14" fill="#334155">2,822</text>
+<text x="315" y="173" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">SHEPPARD WEST STATION</text>
+<rect x="330" y="152" width="535.2" height="30" rx="4" fill="#dc2626"/>
+<text x="874.2" y="173" font-family="Arial" font-size="14" fill="#334155">2,221</text>
+<text x="315" y="220" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WILSON STATION</text>
+<rect x="330" y="199" width="517.1" height="30" rx="4" fill="#dc2626"/>
+<text x="856.1" y="220" font-family="Arial" font-size="14" fill="#334155">2,146</text>
+<text x="315" y="267" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">KIPLING STATION</text>
+<rect x="330" y="246" width="494.0" height="30" rx="4" fill="#dc2626"/>
+<text x="833.0" y="267" font-family="Arial" font-size="14" fill="#334155">2,050</text>
+<text x="315" y="314" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">KENNEDY BD STATION</text>
+<rect x="330" y="293" width="446.0" height="30" rx="4" fill="#dc2626"/>
+<text x="785.0" y="314" font-family="Arial" font-size="14" fill="#334155">1,851</text>
+<text x="315" y="361" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">LAWRENCE STATION</text>
+<rect x="330" y="340" width="436.9" height="30" rx="4" fill="#dc2626"/>
+<text x="775.9" y="361" font-family="Arial" font-size="14" fill="#334155">1,813</text>
+<text x="315" y="408" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">BLOOR STATION</text>
+<rect x="330" y="387" width="407.5" height="30" rx="4" fill="#dc2626"/>
+<text x="746.5" y="408" font-family="Arial" font-size="14" fill="#334155">1,691</text>
+<text x="315" y="455" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">DAVISVILLE STATION</text>
+<rect x="330" y="434" width="382.9" height="30" rx="4" fill="#dc2626"/>
+<text x="721.9" y="455" font-family="Arial" font-size="14" fill="#334155">1,589</text>
+<text x="315" y="502" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WARDEN STATION</text>
+<rect x="330" y="481" width="357.6" height="30" rx="4" fill="#dc2626"/>
+<text x="696.6" y="502" font-family="Arial" font-size="14" fill="#334155">1,484</text>
+<text x="315" y="549" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">FINCH STATION</text>
+<rect x="330" y="528" width="355.9" height="30" rx="4" fill="#dc2626"/>
+<text x="694.9" y="549" font-family="Arial" font-size="14" fill="#334155">1,477</text>
+<text x="315" y="596" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">YONGE BD STATION</text>
+<rect x="330" y="575" width="309.4" height="30" rx="4" fill="#dc2626"/>
+<text x="648.4" y="596" font-family="Arial" font-size="14" fill="#334155">1,284</text>
+<text x="315" y="643" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">YORK MILLS STATION</text>
+<rect x="330" y="622" width="299.5" height="30" rx="4" fill="#dc2626"/>
+<text x="638.5" y="643" font-family="Arial" font-size="14" fill="#334155">1,243</text>
+<text x="45" y="731" font-family="Arial" font-size="12" fill="#64748b">Source: Toronto Transit Commission via City of Toronto Open Data. Analysis window: 2025.</text>
+</svg>

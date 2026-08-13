@@ -1,0 +1,7 @@
+line_group,records,positive_delay_records,recorded_delay_minutes,median_delay_minutes,p90_delay_minutes
+Line 1 Yonge-University,13087,5057,40232,0,7.0
+Line 2 Bloor-Danforth,11146,3684,27404,0.0,6.0
+Line 4 Sheppard,1065,352,3115,0,7.0
+Other recorded label,8,1,14,0.0,4.2
+Unspecified,77,1,3,0,0.0
+Multiple lines,354,0,0,0.0,0.0

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="759" viewBox="0 0 1100 759">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Delay-code descriptions with the most recorded minutes</text>
+<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Official TTC code descriptions; unmatched codes remain visible in quality metrics.</text>
+<text x="315" y="126" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">DISORDERLY PATRON</text>
+<rect x="330" y="105" width="680.0" height="30" rx="4" fill="#dc2626"/>
+<text x="1019.0" y="126" font-family="Arial" font-size="14" fill="#334155">7,646</text>
+<text x="315" y="173" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">INJURED/ILL CUSTOMER ON TRAIN – MEDICAL AID REFUSED</text>
+<rect x="330" y="152" width="426.6" height="30" rx="4" fill="#dc2626"/>
+<text x="765.6" y="173" font-family="Arial" font-size="14" fill="#334155">4,797</text>
+<text x="315" y="220" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">UNAUTHORIZED AT TRACK LEVEL</text>
+<rect x="330" y="199" width="348.4" height="30" rx="4" fill="#dc2626"/>
+<text x="687.4" y="220" font-family="Arial" font-size="14" fill="#334155">3,917</text>
+<text x="315" y="267" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">INJURED/ILL CUSTOMER ON TRAIN – TRANSPORTED</text>
+<rect x="330" y="246" width="336.6" height="30" rx="4" fill="#dc2626"/>
+<text x="675.6" y="267" font-family="Arial" font-size="14" fill="#334155">3,785</text>
+<text x="315" y="314" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">SECURITY OTHER</text>
+<rect x="330" y="293" width="304.0" height="30" rx="4" fill="#dc2626"/>
+<text x="643.0" y="314" font-family="Arial" font-size="14" fill="#334155">3,418</text>
+<text x="315" y="361" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">OPTO (COMMUNICATIONS) TRAIN DOOR MONITORING</text>
+<rect x="330" y="340" width="302.9" height="30" rx="4" fill="#dc2626"/>
+<text x="641.9" y="361" font-family="Arial" font-size="14" fill="#334155">3,406</text>
+<text x="315" y="408" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">PAA – NO TROUBLE FOUND</text>
+<rect x="330" y="387" width="262.8" height="30" rx="4" fill="#dc2626"/>
+<text x="601.8" y="408" font-family="Arial" font-size="14" fill="#334155">2,955</text>
+<text x="315" y="455" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WEATHER REPORTS / RELATED PROBLEMS</text>
+<rect x="330" y="434" width="244.1" height="30" rx="4" fill="#dc2626"/>
+<text x="583.1" y="455" font-family="Arial" font-size="14" fill="#334155">2,745</text>
+<text x="315" y="502" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WORK ZONES PROBLEMS – TRACK</text>
+<rect x="330" y="481" width="207.5" height="30" rx="4" fill="#dc2626"/>
+<text x="546.5" y="502" font-family="Arial" font-size="14" fill="#334155">2,333</text>
+<text x="315" y="549" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">TRANSPORTATION OTHER</text>
+<rect x="330" y="528" width="173.9" height="30" rx="4" fill="#dc2626"/>
+<text x="512.9" y="549" font-family="Arial" font-size="14" fill="#334155">1,955</text>
+<text x="315" y="596" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">ASSUALT / PATRON INVOLVED</text>
+<rect x="330" y="575" width="156.4" height="30" rx="4" fill="#dc2626"/>
+<text x="495.4" y="596" font-family="Arial" font-size="14" fill="#334155">1,759</text>
+<text x="315" y="643" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">UNSANITARY VEHICLE</text>
+<rect x="330" y="622" width="154.7" height="30" rx="4" fill="#dc2626"/>
+<text x="493.7" y="643" font-family="Arial" font-size="14" fill="#334155">1,740</text>
+<text x="45" y="731" font-family="Arial" font-size="12" fill="#64748b">Source: Toronto Transit Commission via City of Toronto Open Data. Analysis window: 2025.</text>
+</svg>

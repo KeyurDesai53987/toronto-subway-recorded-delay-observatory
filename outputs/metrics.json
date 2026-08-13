@@ -1,0 +1,28 @@
+{
+  "analysis_start": "2025-01-01",
+  "analysis_end": "2025-12-31",
+  "source_rows_all_dates": 40656,
+  "source_min_date": "2025-01-01",
+  "source_max_date": "2026-06-30",
+  "records_in_window": 25737,
+  "valid_records": 25737,
+  "invalid_records": 0,
+  "recorded_delay_minutes": 70768,
+  "positive_delay_records": 9095,
+  "zero_delay_records": 16642,
+  "zero_delay_share": 0.6466177099118001,
+  "median_delay_all_records": 0,
+  "p90_delay_all_records": 7.0,
+  "median_delay_positive_records": 5,
+  "p90_delay_positive_records": 14.0,
+  "top_10pct_positive_records_share_of_delay_minutes": 0.39431664028939634,
+  "exact_duplicate_fingerprints": 57,
+  "unmatched_code_records": 145,
+  "unmatched_codes": {
+    "PUTO": 136,
+    "XXXXX": 8,
+    "TFPD": 1
+  },
+  "missing_bound_records": 9480,
+  "missing_line_records": 77
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="477" viewBox="0 0 1100 477">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Recorded delay minutes by line grouping</text>
+<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Raw line labels are retained; documented rules group observed variants.</text>
+<text x="315" y="126" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 1 Yonge-University</text>
+<rect x="330" y="105" width="680.0" height="30" rx="4" fill="#dc2626"/>
+<text x="1019.0" y="126" font-family="Arial" font-size="14" fill="#334155">40,232</text>
+<text x="315" y="173" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 2 Bloor-Danforth</text>
+<rect x="330" y="152" width="463.2" height="30" rx="4" fill="#dc2626"/>
+<text x="802.2" y="173" font-family="Arial" font-size="14" fill="#334155">27,404</text>
+<text x="315" y="220" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 4 Sheppard</text>
+<rect x="330" y="199" width="52.6" height="30" rx="4" fill="#dc2626"/>
+<text x="391.6" y="220" font-family="Arial" font-size="14" fill="#334155">3,115</text>
+<text x="315" y="267" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Other recorded label</text>
+<rect x="330" y="246" width="0.2" height="30" rx="4" fill="#dc2626"/>
+<text x="339.2" y="267" font-family="Arial" font-size="14" fill="#334155">14</text>
+<text x="315" y="314" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Unspecified</text>
+<rect x="330" y="293" width="0.1" height="30" rx="4" fill="#dc2626"/>
+<text x="339.1" y="314" font-family="Arial" font-size="14" fill="#334155">3</text>
+<text x="315" y="361" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Multiple lines</text>
+<rect x="330" y="340" width="0.0" height="30" rx="4" fill="#dc2626"/>
+<text x="339.0" y="361" font-family="Arial" font-size="14" fill="#334155">0</text>
+<text x="45" y="449" font-family="Arial" font-size="12" fill="#64748b">Source: Toronto Transit Commission via City of Toronto Open Data. Analysis window: 2025.</text>
+</svg>
