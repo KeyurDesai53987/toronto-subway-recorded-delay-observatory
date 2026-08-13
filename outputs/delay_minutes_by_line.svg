@@ -1,24 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="477" viewBox="0 0 1100 477">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="556" viewBox="0 0 1200 556" role="img" aria-labelledby="title desc">
+<title id="title">Recorded delay minutes by line grouping</title><desc id="desc">Counts are not reliability rates; service-volume denominators are unavailable.</desc>
 <rect width="100%" height="100%" fill="#f8fafc"/>
 <text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Recorded delay minutes by line grouping</text>
-<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Raw line labels are retained; documented rules group observed variants.</text>
-<text x="315" y="126" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 1 Yonge-University</text>
-<rect x="330" y="105" width="680.0" height="30" rx="4" fill="#dc2626"/>
-<text x="1019.0" y="126" font-family="Arial" font-size="14" fill="#334155">40,232</text>
-<text x="315" y="173" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 2 Bloor-Danforth</text>
-<rect x="330" y="152" width="463.2" height="30" rx="4" fill="#dc2626"/>
-<text x="802.2" y="173" font-family="Arial" font-size="14" fill="#334155">27,404</text>
-<text x="315" y="220" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Line 4 Sheppard</text>
-<rect x="330" y="199" width="52.6" height="30" rx="4" fill="#dc2626"/>
-<text x="391.6" y="220" font-family="Arial" font-size="14" fill="#334155">3,115</text>
-<text x="315" y="267" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Other recorded label</text>
-<rect x="330" y="246" width="0.2" height="30" rx="4" fill="#dc2626"/>
-<text x="339.2" y="267" font-family="Arial" font-size="14" fill="#334155">14</text>
-<text x="315" y="314" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Unspecified</text>
-<rect x="330" y="293" width="0.1" height="30" rx="4" fill="#dc2626"/>
-<text x="339.1" y="314" font-family="Arial" font-size="14" fill="#334155">3</text>
-<text x="315" y="361" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">Multiple lines</text>
-<rect x="330" y="340" width="0.0" height="30" rx="4" fill="#dc2626"/>
-<text x="339.0" y="361" font-family="Arial" font-size="14" fill="#334155">0</text>
-<text x="45" y="449" font-family="Arial" font-size="12" fill="#64748b">Source: Toronto Transit Commission via City of Toronto Open Data. Analysis window: 2025.</text>
+<text x="45" y="78" font-family="Arial" font-size="14" fill="#475569">Counts are not reliability rates; service-volume denominators are unavailable.</text>
+<text x="372" y="134" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Line 1 Yonge-University</tspan>
+</text>
+<rect x="390" y="112" width="700.0" height="34" rx="4" fill="#c2410c"/>
+<text x="1099.0" y="135" font-family="Arial" font-size="14" fill="#334155">40,232.0 minutes</text>
+<text x="372" y="192" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Line 2 Bloor-Danforth</tspan>
+</text>
+<rect x="390" y="170" width="476.8" height="34" rx="4" fill="#c2410c"/>
+<text x="875.8" y="193" font-family="Arial" font-size="14" fill="#334155">27,404.0 minutes</text>
+<text x="372" y="250" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Line 4 Sheppard</tspan>
+</text>
+<rect x="390" y="228" width="54.2" height="34" rx="4" fill="#c2410c"/>
+<text x="453.2" y="251" font-family="Arial" font-size="14" fill="#334155">3,115.0 minutes</text>
+<text x="372" y="308" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Other recorded label</tspan>
+</text>
+<rect x="390" y="286" width="0.2" height="34" rx="4" fill="#c2410c"/>
+<text x="399.2" y="309" font-family="Arial" font-size="14" fill="#334155">14.0 minutes</text>
+<text x="372" y="366" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Unspecified</tspan>
+</text>
+<rect x="390" y="344" width="0.1" height="34" rx="4" fill="#c2410c"/>
+<text x="399.1" y="367" font-family="Arial" font-size="14" fill="#334155">3.0 minutes</text>
+<text x="372" y="424" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Multiple lines</tspan>
+</text>
+<rect x="390" y="402" width="0.0" height="34" rx="4" fill="#c2410c"/>
+<text x="399.0" y="425" font-family="Arial" font-size="14" fill="#334155">0.0 minutes</text>
+<text x="45" y="528" font-family="Arial" font-size="12" fill="#64748b">Source: TTC via City of Toronto Open Data. Fixed analysis window: 2025.</text>
 </svg>

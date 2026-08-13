@@ -1,79 +1,97 @@
-# Toronto Transit Reliability Observatory
+# Toronto Subway Recorded-Delay Observatory
 
-A reproducible operational analysis of TTC subway delay records, built from the official City of Toronto Open Data release. The published view is frozen to calendar year 2025 so a later monthly source refresh cannot rewrite the findings.
+A reproducible operational analysis of TTC subway delay records from the official City of Toronto Open Data release. The evidence is frozen to calendar year 2025, so monthly source refreshes cannot silently rewrite the published findings.
 
-![Recorded delay minutes by line](outputs/delay_minutes_by_line.svg)
+![Monthly recorded delay minutes](outputs/monthly_delay_minutes.svg)
 
 ## Decision question
 
-Where do TTC-recorded subway delay minutes concentrate by line, station, official delay-code description, and time period—and which apparent patterns are robust enough to prioritize for deeper operational investigation?
+Where do TTC-recorded delay events and minutes concentrate by month, line, canonical station, official delay description, and time period—and which patterns warrant deeper operational investigation?
 
-This repository does **not** estimate affected riders, economic loss, causal effects, or future performance. The dataset has no passenger exposure or counterfactual fields, so those claims would be unsupported.
+This is deliberately called a **recorded-delay analysis**, not a reliability-rate analysis. The source does not contain scheduled trains, actual service volume, affected riders, counterfactual performance, or economic cost.
 
-## What makes the analysis defensible
+## 2025 readout
 
-- Two official files are checked in unchanged: the delay records and TTC code dictionary.
-- `data/source_manifest.json` records source URLs, retrieval date, licence, analysis window, and SHA-256 checksums.
-- Raw line labels stay in the cleaned record model; a transparent function groups observed variants for reporting.
-- Zero-minute records remain in frequency metrics and are reported separately from positive-delay severity.
-- Unknown delay codes are flagged as `UNMATCHED CODE`; no description is inferred.
-- Every headline metric is regenerated from the raw files with Python's standard library.
+- **25,737** valid records and **70,768** recorded delay minutes
+- **9,095** positive-delay records; **64.7%** of records report zero delay minutes
+- Median positive delay: **5 minutes**; p90: **14 minutes**
+- Largest 10% of positive-delay records: **39.4%** of recorded delay minutes
+- **57** duplicate-fingerprint groups retained because the source has no incident key
+- **145** unmatched-code records retained and routed to a review table
 
-## Analysis path and reasoning
+Exact regenerated findings and limitations are in [outputs/findings.md](outputs/findings.md).
 
-1. **Freeze the window.** Use 2025-01-01 through 2025-12-31 even though the downloaded resource extends into 2026. This prevents monthly refreshes from changing a portfolio claim.
-2. **Validate before aggregating.** Parse every date/time and duration, reject negative or malformed values to an exception file, and reconcile valid plus invalid rows to the source-window count.
-3. **Keep frequency and severity separate.** A record can have zero delay minutes. Counting records answers a different question from summing minutes.
-4. **Join only authoritative labels.** Codes are joined to the TTC dictionary. Missing matches stay explicit so dictionary drift is visible.
-5. **Inspect concentration.** Compare line, station, cause, and time-period aggregates; quantify how much recorded delay is carried by the largest positive-delay events.
-6. **State the boundary.** Rankings are investigation queues, not proof of root cause or the value of a proposed intervention.
+## Analytical views
 
-## Results
+### Monthly trend
 
-The generated [findings report](outputs/findings.md) contains the exact readout and interpretation limits.
+![Monthly recorded delay minutes](outputs/monthly_delay_minutes.svg)
 
-![Stations with the most recorded delay minutes](outputs/top_stations.svg)
+Monthly totals show movement within one complete calendar year without comparing full and partial years.
+
+### Clock-hour-normalized time periods
+
+![Recorded delay minutes per clock hour](outputs/time_period_rate.svg)
+
+The source periods have unequal lengths: AM/PM peak are four hours, midday/evening five, and overnight six. This view divides each period’s annual total by its clock hours across all 365 days. It corrects bucket duration, but not scheduled train frequency.
+
+### Canonical station concentration
+
+![Canonical stations with the most recorded delay minutes](outputs/top_stations.svg)
+
+Station rankings use only records explicitly identified as stations. Yards, route spans, tunnels, and other locations remain separate. Every transformation is inspectable in `outputs/station_alias_audit.csv`; raw labels are never overwritten.
+
+### Cause frequency versus severity
+
+![Cause frequency versus positive-event severity](outputs/cause_frequency_vs_severity.svg)
+
+The scatter separates two questions that a single ranking hides: how often a cause has a positive-delay record, and the median duration of those positive records. It does not collapse them into an arbitrary composite score.
+
+### Line and cause totals
+
+![Recorded delay minutes by line grouping](outputs/delay_minutes_by_line.svg)
 
 ![Delay descriptions with the most recorded minutes](outputs/top_causes.svg)
 
-Machine-readable outputs:
+Line totals describe recorded minutes, not comparative reliability. Longer or more frequently operated lines can accumulate more exposure.
 
-- `outputs/metrics.json` — headline metrics and quality checks
-- `outputs/by_line.csv` and `outputs/by_time_period.csv` — operational slices
-- `outputs/top_stations.csv` and `outputs/top_causes.csv` — ranked investigation queues
-- `outputs/invalid_rows.csv` — records excluded by validation, if any
+## Data decisions and problems solved
 
-## Problems encountered and choices made
+### Mixed complete and partial years
 
-### Source refreshes mix complete and incomplete periods
+The downloaded resource currently covers January 2025 through June 2026. The published analysis fixes 2025-01-01 through 2025-12-31 and records that window in code and provenance metadata.
 
-The official resource is refreshed monthly and currently includes 2026 records. Using the entire file would make results change on every refresh and compare a full year with a partial year. The analysis therefore fixes one complete calendar year and records that boundary in both code and the source manifest.
+### 819 inconsistent location labels
 
-### The same line is recorded with multiple labels
+The source includes platform annotations, line suffixes, spelling variants, route spans, yards, and future-line locations. The pipeline:
 
-Observed values include `YU`, `YUS`, `LINE 1`, `BD`, and combined labels such as `YU/BD`. Replacing raw values would destroy auditability. The pipeline retains `line_raw` and creates a separate documented `line_group`; combined values are classified as `Multiple lines` rather than forced onto one line.
+1. preserves `station_raw`;
+2. classifies station versus non-station locations;
+3. removes only explicit station/platform suffixes;
+4. applies a short, code-reviewed set of factual aliases;
+5. publishes all raw-to-canonical mappings and record counts.
 
-### Zero-minute rows can distort a single “average delay”
+Uncertain labels are not silently forced onto a station.
 
-Dropping them would understate logged-event frequency; mixing them into severity without explanation would understate event duration. The solution reports all-record and positive-delay metrics separately.
+### Zero-minute records
 
-### The code dictionary does not match every record
+Dropping zero-minute rows would understate logged-event frequency; mixing them into event severity without explanation would understate duration. Aggregates therefore report record count, positive record count/share, all-record median, positive-record median, and positive-record p90 separately.
 
-Three recorded codes are absent from the downloaded dictionary. Guessing meanings would manufacture facts. The pipeline exposes the mismatch count and keeps the label `UNMATCHED CODE`.
+### Dictionary drift
 
-### Similar rows are not automatically duplicate incidents
+Three recorded codes are absent from the downloaded TTC dictionary. `outputs/unmatched_code_review.csv` shows counts and one-character dictionary candidates, including the visible `PUTO`/`PUT0` inconsistency. Candidates are not automatically accepted.
 
-Some different source IDs have the same date, time, station, code, duration, direction, line, and vehicle. That is reported as a duplicate-fingerprint quality signal, but the rows are retained because the TTC source does not provide an incident key or say those records are duplicates.
+### Similar rows with different source IDs
 
-## Reproduce
+The pipeline reports both duplicate-fingerprint group count and excess-row count. It retains every row because the source does not define those records as duplicate incidents.
+
+### Official-file encoding
+
+Some dictionary descriptions contain UTF-8 text decoded as Latin-1. The display layer repairs those sequences; the downloaded file remains unchanged and checksum-verifiable.
+
+## Reproducibility and quality gates
 
 Requires Python 3.10+ and no third-party packages.
-
-```bash
-make all
-```
-
-Equivalent direct commands (useful on macOS when developer tools are unavailable):
 
 ```bash
 python3 src/analyze.py
@@ -81,19 +99,32 @@ python3 -m unittest discover -s tests -v
 python3 src/verify.py
 ```
 
-`make all` regenerates the tables, report, and SVG charts; runs unit tests against the checked-in official data; verifies source checksums; and reconciles aggregate totals with headline metrics.
+Or, where `make` is available:
 
-## Repository map
-
-```text
-data/raw/                 official files, unchanged
-data/source_manifest.json provenance, licence, hashes, fixed window
-src/analyze.py            validation, joins, metrics, tables, SVG charts
-src/verify.py             checksum and reconciliation gates
-tests/test_analysis.py    boundary and transformation tests
-outputs/                  generated evidence and visuals
+```bash
+make all
 ```
 
-## Data source and licence
+GitHub Actions repeats regeneration, eight tests, checksum verification, output reconciliation, and a clean-diff check on every push and pull request.
 
-Source: [TTC Subway Delay Data — City of Toronto Open Data](https://open.toronto.ca/dataset/ttc-subway-delay-data/), published by the Toronto Transit Commission. Data is used under the [Open Government Licence — Toronto](https://open.toronto.ca/open-data-licence/). See `data/source_manifest.json` for exact resource URLs and hashes.
+## Evidence inventory
+
+- `data/raw/` — official downloaded files, unchanged
+- `data/source_manifest.json` — source URLs, retrieval date, licence, hashes, and fixed window
+- `outputs/metrics.json` — headline and data-quality metrics
+- `outputs/by_month.csv`, `by_line.csv`, `by_time_period.csv` — analytical slices
+- `outputs/top_stations.csv`, `top_causes.csv` — investigation rankings
+- `outputs/station_alias_audit.csv` — every location mapping and its method
+- `outputs/unmatched_code_review.csv` — unresolved code anomalies and candidate matches
+- `outputs/invalid_rows.csv` — validation exceptions; header-only when there are none
+- `src/analyze.py` — validation, canonicalization, analysis, and SVG generation
+- `src/verify.py` — explicit checksum and reconciliation failures that remain active under `python -O`
+- `tests/test_analysis.py` — transformations, observed variants, boundaries, and empty-output behavior
+
+## Interpretation boundary
+
+These records describe logged TTC delay events. Rankings identify operational investigation queues; they do not establish root cause, affected passenger volume, system reliability, or the return from an intervention.
+
+## Source and licence
+
+Source: [TTC Subway Delay Data — City of Toronto Open Data](https://open.toronto.ca/dataset/ttc-subway-delay-data/), published by the Toronto Transit Commission. Data is used under the [Open Government Licence — Toronto](https://open.toronto.ca/open-data-licence/). Exact resource URLs and SHA-256 hashes are in `data/source_manifest.json`.

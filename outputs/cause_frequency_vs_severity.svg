@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Cause frequency versus positive-delay severity</title>
+<desc id="desc">Top twelve causes by total recorded delay minutes. Horizontal position is positive-delay record count; vertical position is median minutes among positive-delay records.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Cause frequency versus event severity</text>
+<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Neither axis is passenger impact; labels are official TTC descriptions.</text>
+<line x1="105" y1="665" x2="1145" y2="665" stroke="#64748b"/>
+<line x1="105" y1="100" x2="105" y2="665" stroke="#64748b"/>
+<text x="625.0" y="732" text-anchor="middle" font-family="Arial" font-size="14">Positive-delay record count</text>
+<text x="24" y="382.5" transform="rotate(-90 24 382.5)" text-anchor="middle" font-family="Arial" font-size="14">Median positive-delay minutes</text>
+<circle cx="1145.0" cy="382.5" r="7" fill="#c2410c" opacity="0.82"><title>DISORDERLY PATRON</title></circle>
+<text x="1137.0" y="374.5" text-anchor="end" font-family="Arial" font-size="11" fill="#334155">DISORDERLY PATRON</text>
+<circle cx="687.5" cy="382.5" r="7" fill="#c2410c" opacity="0.82"><title>INJURED/ILL CUSTOMER ON TRAIN – MEDICAL AID REFUSED</title></circle>
+<text x="695.5" y="400.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">INJURED/ILL CUSTOMER ON TRA…</text>
+<circle cx="385.4" cy="100.0" r="7" fill="#c2410c" opacity="0.82"><title>UNAUTHORIZED AT TRACK LEVEL</title></circle>
+<text x="393.4" y="92.0" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">UNAUTHORIZED AT TRACK LEVEL</text>
+<circle cx="400.7" cy="269.5" r="7" fill="#c2410c" opacity="0.82"><title>INJURED/ILL CUSTOMER ON TRAIN – TRANSPORTED</title></circle>
+<text x="408.7" y="287.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">INJURED/ILL CUSTOMER ON TRA…</text>
+<circle cx="453.8" cy="382.5" r="7" fill="#c2410c" opacity="0.82"><title>SECURITY OTHER</title></circle>
+<text x="461.8" y="374.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">SECURITY OTHER</text>
+<circle cx="665.9" cy="439.0" r="7" fill="#c2410c" opacity="0.82"><title>OPTO (COMMUNICATIONS) TRAIN DOOR MONITORING</title></circle>
+<text x="673.9" y="457.0" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">OPTO (COMMUNICATIONS) TRAIN…</text>
+<circle cx="744.1" cy="439.0" r="7" fill="#c2410c" opacity="0.82"><title>PAA – NO TROUBLE FOUND</title></circle>
+<text x="752.1" y="431.0" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">PAA – NO TROUBLE FOUND</text>
+<circle cx="252.4" cy="495.5" r="7" fill="#c2410c" opacity="0.82"><title>WEATHER REPORTS / RELATED PROBLEMS</title></circle>
+<text x="260.4" y="513.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">WEATHER REPORTS / RELATED P…</text>
+<circle cx="283.9" cy="269.5" r="7" fill="#c2410c" opacity="0.82"><title>WORK ZONES PROBLEMS – TRACK</title></circle>
+<text x="291.9" y="261.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">WORK ZONES PROBLEMS – TRACK</text>
+<circle cx="409.7" cy="382.5" r="7" fill="#c2410c" opacity="0.82"><title>TRANSPORTATION OTHER</title></circle>
+<text x="417.7" y="400.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">TRANSPORTATION OTHER</text>
+<circle cx="243.4" cy="156.5" r="7" fill="#c2410c" opacity="0.82"><title>ASSUALT / PATRON INVOLVED</title></circle>
+<text x="251.4" y="148.5" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">ASSUALT / PATRON INVOLVED</text>
+<circle cx="458.3" cy="439.0" r="7" fill="#c2410c" opacity="0.82"><title>UNSANITARY VEHICLE</title></circle>
+<text x="466.3" y="457.0" text-anchor="start" font-family="Arial" font-size="11" fill="#334155">UNSANITARY VEHICLE</text>
+</svg>

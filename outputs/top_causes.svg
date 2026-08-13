@@ -1,42 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="759" viewBox="0 0 1100 759">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="904" viewBox="0 0 1200 904" role="img" aria-labelledby="title desc">
+<title id="title">Delay descriptions with the most recorded minutes</title><desc id="desc">Official TTC descriptions; long labels are wrapped.</desc>
 <rect width="100%" height="100%" fill="#f8fafc"/>
-<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Delay-code descriptions with the most recorded minutes</text>
-<text x="45" y="76" font-family="Arial" font-size="14" fill="#475569">Official TTC code descriptions; unmatched codes remain visible in quality metrics.</text>
-<text x="315" y="126" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">DISORDERLY PATRON</text>
-<rect x="330" y="105" width="680.0" height="30" rx="4" fill="#dc2626"/>
-<text x="1019.0" y="126" font-family="Arial" font-size="14" fill="#334155">7,646</text>
-<text x="315" y="173" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">INJURED/ILL CUSTOMER ON TRAIN – MEDICAL AID REFUSED</text>
-<rect x="330" y="152" width="426.6" height="30" rx="4" fill="#dc2626"/>
-<text x="765.6" y="173" font-family="Arial" font-size="14" fill="#334155">4,797</text>
-<text x="315" y="220" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">UNAUTHORIZED AT TRACK LEVEL</text>
-<rect x="330" y="199" width="348.4" height="30" rx="4" fill="#dc2626"/>
-<text x="687.4" y="220" font-family="Arial" font-size="14" fill="#334155">3,917</text>
-<text x="315" y="267" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">INJURED/ILL CUSTOMER ON TRAIN – TRANSPORTED</text>
-<rect x="330" y="246" width="336.6" height="30" rx="4" fill="#dc2626"/>
-<text x="675.6" y="267" font-family="Arial" font-size="14" fill="#334155">3,785</text>
-<text x="315" y="314" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">SECURITY OTHER</text>
-<rect x="330" y="293" width="304.0" height="30" rx="4" fill="#dc2626"/>
-<text x="643.0" y="314" font-family="Arial" font-size="14" fill="#334155">3,418</text>
-<text x="315" y="361" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">OPTO (COMMUNICATIONS) TRAIN DOOR MONITORING</text>
-<rect x="330" y="340" width="302.9" height="30" rx="4" fill="#dc2626"/>
-<text x="641.9" y="361" font-family="Arial" font-size="14" fill="#334155">3,406</text>
-<text x="315" y="408" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">PAA – NO TROUBLE FOUND</text>
-<rect x="330" y="387" width="262.8" height="30" rx="4" fill="#dc2626"/>
-<text x="601.8" y="408" font-family="Arial" font-size="14" fill="#334155">2,955</text>
-<text x="315" y="455" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WEATHER REPORTS / RELATED PROBLEMS</text>
-<rect x="330" y="434" width="244.1" height="30" rx="4" fill="#dc2626"/>
-<text x="583.1" y="455" font-family="Arial" font-size="14" fill="#334155">2,745</text>
-<text x="315" y="502" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">WORK ZONES PROBLEMS – TRACK</text>
-<rect x="330" y="481" width="207.5" height="30" rx="4" fill="#dc2626"/>
-<text x="546.5" y="502" font-family="Arial" font-size="14" fill="#334155">2,333</text>
-<text x="315" y="549" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">TRANSPORTATION OTHER</text>
-<rect x="330" y="528" width="173.9" height="30" rx="4" fill="#dc2626"/>
-<text x="512.9" y="549" font-family="Arial" font-size="14" fill="#334155">1,955</text>
-<text x="315" y="596" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">ASSUALT / PATRON INVOLVED</text>
-<rect x="330" y="575" width="156.4" height="30" rx="4" fill="#dc2626"/>
-<text x="495.4" y="596" font-family="Arial" font-size="14" fill="#334155">1,759</text>
-<text x="315" y="643" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">UNSANITARY VEHICLE</text>
-<rect x="330" y="622" width="154.7" height="30" rx="4" fill="#dc2626"/>
-<text x="493.7" y="643" font-family="Arial" font-size="14" fill="#334155">1,740</text>
-<text x="45" y="731" font-family="Arial" font-size="12" fill="#64748b">Source: Toronto Transit Commission via City of Toronto Open Data. Analysis window: 2025.</text>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Delay descriptions with the most recorded minutes</text>
+<text x="45" y="78" font-family="Arial" font-size="14" fill="#475569">Official TTC descriptions; long labels are wrapped.</text>
+<text x="372" y="134" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">DISORDERLY PATRON</tspan>
+</text>
+<rect x="390" y="112" width="700.0" height="34" rx="4" fill="#c2410c"/>
+<text x="1099.0" y="135" font-family="Arial" font-size="14" fill="#334155">7,646.0 minutes</text>
+<text x="372" y="184" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">INJURED/ILL CUSTOMER ON TRAIN –</tspan>
+<tspan x="372" dy="17">MEDICAL AID REFUSED</tspan>
+</text>
+<rect x="390" y="170" width="439.2" height="34" rx="4" fill="#c2410c"/>
+<text x="838.2" y="193" font-family="Arial" font-size="14" fill="#334155">4,797.0 minutes</text>
+<text x="372" y="250" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">UNAUTHORIZED AT TRACK LEVEL</tspan>
+</text>
+<rect x="390" y="228" width="358.6" height="34" rx="4" fill="#c2410c"/>
+<text x="757.6" y="251" font-family="Arial" font-size="14" fill="#334155">3,917.0 minutes</text>
+<text x="372" y="300" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">INJURED/ILL CUSTOMER ON TRAIN –</tspan>
+<tspan x="372" dy="17">TRANSPORTED</tspan>
+</text>
+<rect x="390" y="286" width="346.5" height="34" rx="4" fill="#c2410c"/>
+<text x="745.5" y="309" font-family="Arial" font-size="14" fill="#334155">3,785.0 minutes</text>
+<text x="372" y="366" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">SECURITY OTHER</tspan>
+</text>
+<rect x="390" y="344" width="312.9" height="34" rx="4" fill="#c2410c"/>
+<text x="711.9" y="367" font-family="Arial" font-size="14" fill="#334155">3,418.0 minutes</text>
+<text x="372" y="416" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">OPTO (COMMUNICATIONS) TRAIN DOOR</tspan>
+<tspan x="372" dy="17">MONITORING</tspan>
+</text>
+<rect x="390" y="402" width="311.8" height="34" rx="4" fill="#c2410c"/>
+<text x="710.8" y="425" font-family="Arial" font-size="14" fill="#334155">3,406.0 minutes</text>
+<text x="372" y="482" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">PAA – NO TROUBLE FOUND</tspan>
+</text>
+<rect x="390" y="460" width="270.5" height="34" rx="4" fill="#c2410c"/>
+<text x="669.5" y="483" font-family="Arial" font-size="14" fill="#334155">2,955.0 minutes</text>
+<text x="372" y="540" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">WEATHER REPORTS / RELATED PROBLEMS</tspan>
+</text>
+<rect x="390" y="518" width="251.3" height="34" rx="4" fill="#c2410c"/>
+<text x="650.3" y="541" font-family="Arial" font-size="14" fill="#334155">2,745.0 minutes</text>
+<text x="372" y="598" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">WORK ZONES PROBLEMS – TRACK</tspan>
+</text>
+<rect x="390" y="576" width="213.6" height="34" rx="4" fill="#c2410c"/>
+<text x="612.6" y="599" font-family="Arial" font-size="14" fill="#334155">2,333.0 minutes</text>
+<text x="372" y="656" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">TRANSPORTATION OTHER</tspan>
+</text>
+<rect x="390" y="634" width="179.0" height="34" rx="4" fill="#c2410c"/>
+<text x="578.0" y="657" font-family="Arial" font-size="14" fill="#334155">1,955.0 minutes</text>
+<text x="372" y="714" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">ASSUALT / PATRON INVOLVED</tspan>
+</text>
+<rect x="390" y="692" width="161.0" height="34" rx="4" fill="#c2410c"/>
+<text x="560.0" y="715" font-family="Arial" font-size="14" fill="#334155">1,759.0 minutes</text>
+<text x="372" y="772" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">UNSANITARY VEHICLE</tspan>
+</text>
+<rect x="390" y="750" width="159.3" height="34" rx="4" fill="#c2410c"/>
+<text x="558.3" y="773" font-family="Arial" font-size="14" fill="#334155">1,740.0 minutes</text>
+<text x="45" y="876" font-family="Arial" font-size="12" fill="#64748b">Source: TTC via City of Toronto Open Data. Fixed analysis window: 2025.</text>
 </svg>

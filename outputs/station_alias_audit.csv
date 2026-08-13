@@ -1,0 +1,820 @@
+raw_location,canonical_location,location_type,mapping_method,records
+1 ST CLAIR AVENUE EAST,1 ST CLAIR AVENUE EAST,non-station,preserved non-station location,1
+250 BLOOR ST E,250 BLOOR ST E,non-station,preserved non-station location,1
+30 LOCKPORT AVE,30 LOCKPORT AVE,non-station,preserved non-station location,1
+35 WHITE HEATHER BLVD,35 WHITE HEATHER BLVD,non-station,preserved non-station location,1
+ALL OPEN CUT AREA,ALL OPEN CUT AREA,non-station,preserved non-station location,1
+APPRAOCHING KENNEDY BD,APPRAOCHING KENNEDY BD,non-station,preserved non-station location,1
+APPROACHING DUNDAS WES,APPROACHING DUNDAS WES,non-station,preserved non-station location,1
+APPROACHING FINCH STAT,APPROACHING FINCH STAT,non-station,preserved non-station location,1
+APPROACHING KIPLING,APPROACHING KIPLING,non-station,preserved non-station location,1
+APPROACHING KIPLING ST,APPROACHING KIPLING ST,non-station,preserved non-station location,1
+APPROACHING OLD MILL S,APPROACHING OLD MILL S,non-station,preserved non-station location,1
+ARROW GARAGE,ARROW GARAGE,non-station,preserved non-station location,1
+ASQUITH SUBSTATION,ASQUITH SUBSTATION,non-station,preserved non-station location,1
+AVENUE ECLRT STATION,AVENUE ECLRT STATION,station,station suffix removed,1
+AVENUE STATION,AVENUE STATION,station,station suffix removed,2
+B/W BLOOR DANFORTH SUB,B/W BLOOR DANFORTH SUB,non-station,preserved non-station location,1
+BATHURST AND DUPONT,BATHURST AND DUPONT,non-station,preserved non-station location,1
+BATHURST STATION,BATHURST STATION,station,station suffix removed,314
+BATHURST TO CHRISTIE,BATHURST TO CHRISTIE,non-station,preserved route-span or multi-location label,1
+BAY,BAY,non-station,preserved non-station location,1
+BAY LOWER,BAY LOWER,non-station,preserved non-station location,2
+BAY STATION,BAY STATION,station,station suffix removed,212
+BAY STATION (CUMBERLAN,BAY STATION,station,station suffix removed,1
+BAY STATION (LEAVING),BAY STATION,station,station suffix removed,1
+BAY STATION (LOST AND,BAY STATION,station,station suffix removed,1
+BAY STATION BELAIR EXI,BAY STATION,station,station suffix removed,1
+BAY STATION- CUMBERLAN,BAY STATION,station,station suffix removed,1
+BAY STATION- LOST ARTI,BAY STATION,station,station suffix removed,1
+BAYVIEW,BAYVIEW,non-station,preserved non-station location,1
+BAYVIEW STATION,BAYVIEW STATION,station,station suffix removed,158
+BAYVIEW STATION (APPRO,BAYVIEW STATION,station,station suffix removed,1
+BAYVIEW STATION (LEAVI,BAYVIEW STATION,station,station suffix removed,1
+BAYVIEW STATION - DEPA,BAYVIEW STATION,station,station suffix removed,1
+BAYVIEW SUBSTATION,BAYVIEW SUBSTATION,non-station,preserved non-station location,1
+BESSARION STATION,BESSARION STATION,station,station suffix removed,91
+BETWEEN SHERBOURNE AND,BETWEEN SHERBOURNE AND,non-station,preserved non-station location,1
+BIRCHMOUNT DIVISION,BIRCHMOUNT DIVISION,non-station,preserved non-station location,1
+BIRCHMOUNT EMERGENCY E,BIRCHMOUNT EMERGENCY E,non-station,preserved non-station location,1
+BLOOR - DANFORTH,BLOOR - DANFORTH,non-station,preserved non-station location,1
+BLOOR - DANFOTH JANE S,BLOOR - DANFOTH JANE S,non-station,preserved non-station location,1
+BLOOR DANFORTH AND YOU,BLOOR DANFORTH AND YOU,non-station,preserved non-station location,1
+BLOOR DANFORTH LINE,BLOOR DANFORTH LINE,non-station,preserved non-station location,2
+BLOOR DANFORTH LINE 2,BLOOR DANFORTH LINE 2,non-station,preserved non-station location,5
+BLOOR DANFORTH SUBWAY,BLOOR DANFORTH SUBWAY,non-station,preserved non-station location,5
+BLOOR HUB,BLOOR HUB,non-station,preserved non-station location,1
+BLOOR STATION TO EGLIN,BLOOR STATION TO EGLIN,non-station,preserved route-span or multi-location label,1
+BLOOR STATION TO ROSED,BLOOR STATION TO ROSED,non-station,preserved route-span or multi-location label,1
+BLOOR TO ROSEDALE STAT,BLOOR TO ROSEDALE STAT,non-station,preserved route-span or multi-location label,1
+BLOOR YONGE,BLOOR YONGE,non-station,preserved non-station location,1
+BLOOR- DANFORTH LINE,BLOOR- DANFORTH LINE,non-station,preserved non-station location,1
+BLOOR- DANFORTH LINE 2,BLOOR- DANFORTH LINE 2,non-station,preserved non-station location,1
+BLOOR-DANFORTH,BLOOR-DANFORTH,non-station,preserved non-station location,1
+BLOOR-DANFORTH JANE ST,BLOOR-DANFORTH JANE ST,non-station,preserved non-station location,1
+BLOOR-DANFORTH LINE,BLOOR-DANFORTH LINE,non-station,preserved non-station location,4
+BLOOR-DANFORTH LINE 2,BLOOR-DANFORTH LINE 2,non-station,preserved non-station location,3
+BLOOR-DANFORTH SUBWAY,BLOOR-DANFORTH SUBWAY,non-station,preserved non-station location,1
+BLOOR STATION,BLOOR-YONGE STATION,station,explicit override,915
+BLOOR STATION (APPROAC,BLOOR-YONGE STATION,station,explicit override,1
+BLOOR STATION (EXITING,BLOOR-YONGE STATION,station,explicit override,1
+BLOOR STATION (TOWARDS,BLOOR-YONGE STATION,station,explicit override,1
+BLOOR STATION (UNKNOWN,BLOOR-YONGE STATION,station,explicit override,1
+BLOOR STATION ENTERING,BLOOR-YONGE STATION,station,explicit override,1
+BLOOR STATION SOUTH,BLOOR-YONGE STATION,station,explicit override,1
+YONGE BD STATION,BLOOR-YONGE STATION,station,explicit override,512
+YONGE BD STATION (LEAV,BLOOR-YONGE STATION,station,explicit override,1
+YONGE STATION,BLOOR-YONGE STATION,station,explicit override,9
+BROADVIEW,BROADVIEW,non-station,preserved non-station location,1
+BROADVIEW STATION,BROADVIEW STATION,station,station suffix removed,377
+BROADVIEW STATION (LEA,BROADVIEW STATION,station,station suffix removed,3
+BROADVIEW STATION TO S,BROADVIEW STATION TO S,non-station,preserved route-span or multi-location label,1
+BROADVIEW TO WOODBINE,BROADVIEW TO WOODBINE,non-station,preserved route-span or multi-location label,1
+"BROADVIEW, CASTLE FRAN","BROADVIEW, CASTLE FRAN",non-station,preserved non-station location,1
+CALENDONIA STATION,CALENDONIA STATION,station,station suffix removed,1
+CASTLE FRANK STATION,CASTLE FRANK STATION,station,station suffix removed,183
+CASTLE FRANK STATION (,CASTLE FRANK STATION,station,station suffix removed,1
+CASTLE FRANK STATION T,CASTLE FRANK STATION,station,station suffix removed,1
+CEDARVALE YU STATION,CEDARVALE YU STATION,station,station suffix removed,19
+CELEDONIA STATION,CELEDONIA STATION,station,station suffix removed,1
+CHESTER CENTRE TRACK,CHESTER CENTRE TRACK,non-station,preserved non-station location,1
+CHESTER STATION,CHESTER STATION,station,station suffix removed,199
+CHESTER STATION (APPRO,CHESTER STATION,station,station suffix removed,3
+CHESTER STATION (ENTER,CHESTER STATION,station,station suffix removed,1
+CHESTER STATION (LEAVI,CHESTER STATION,station,station suffix removed,1
+CHRISTIE STATION,CHRISTIE STATION,station,station suffix removed,231
+CHRISTIE STATION (APPR,CHRISTIE STATION,station,station suffix removed,1
+CHRISTIE STATION (LEAV,CHRISTIE STATION,station,station suffix removed,1
+CHRISTIE STATION - APP,CHRISTIE STATION,station,station suffix removed,1
+CHURCH EE,CHURCH EE,non-station,preserved non-station location,1
+CLANTON PARK,CLANTON PARK,non-station,preserved non-station location,1
+COLLEGE AND BATHURST,COLLEGE AND BATHURST,non-station,preserved non-station location,1
+COLLEGE AND WELLESLEY,COLLEGE AND WELLESLEY,non-station,preserved non-station location,1
+COLLEGE STATION,COLLEGE STATION,station,station suffix removed,371
+COLLEGE STATION LEAVIN,COLLEGE STATION,station,station suffix removed,1
+COLLEGE STATION TOWARD,COLLEGE STATION,station,station suffix removed,1
+COLLEGE STATION TO OSG,COLLEGE STATION TO OSG,non-station,preserved route-span or multi-location label,1
+COLLEGE TO OSGOODE LIN,COLLEGE TO OSGOODE LIN,non-station,preserved route-span or multi-location label,1
+COLLEGE TO SHEPPARD,COLLEGE TO SHEPPARD,non-station,preserved route-span or multi-location label,1
+COLLEGE TO SHEPPARD ST,COLLEGE TO SHEPPARD ST,non-station,preserved route-span or multi-location label,1
+COXWELL,COXWELL,non-station,preserved non-station location,1
+COXWELL STATION,COXWELL STATION,station,station suffix removed,350
+COXWELL STATION (APPRO,COXWELL STATION,station,station suffix removed,2
+COXWELL STATION (ENTER,COXWELL STATION,station,station suffix removed,1
+COXWELL STATION APPROA,COXWELL STATION,station,station suffix removed,1
+DANFORTH DIVISION,DANFORTH DIVISION,non-station,preserved non-station location,2
+DANFORTH DIVSION,DANFORTH DIVSION,non-station,preserved non-station location,1
+DAVISVILLE,DAVISVILLE,non-station,preserved non-station location,2
+DAVISVILLE - ST. CLAIR,DAVISVILLE - ST. CLAIR,non-station,preserved non-station location,1
+DAVISVILLE BUILD-UP,DAVISVILLE BUILD-UP,non-station,preserved non-station location,5
+DAVISVILLE CAR HOUSE,DAVISVILLE CAR HOUSE,non-station,preserved non-station location,1
+DAVISVILLE CARHOUSE,DAVISVILLE CARHOUSE,non-station,preserved non-station location,8
+DAVISVILLE CARHOUSE 13,DAVISVILLE CARHOUSE 13,non-station,preserved non-station location,1
+DAVISVILLE STATION,DAVISVILLE STATION,station,station suffix removed,379
+DAVISVILLE STATION ( B,DAVISVILLE STATION,station,station suffix removed,1
+DAVISVILLE STATION (AP,DAVISVILLE STATION,station,station suffix removed,3
+DAVISVILLE STATION (BU,DAVISVILLE STATION,station,station suffix removed,4
+DAVISVILLE STATION (EN,DAVISVILLE STATION,station,station suffix removed,2
+DAVISVILLE STATION - B,DAVISVILLE STATION,station,station suffix removed,1
+DAVISVILLE STATION BUI,DAVISVILLE STATION,station,station suffix removed,1
+DAVISVILLE STATION-HOL,DAVISVILLE STATION,station,station suffix removed,1
+DAVISVILLE STRUCTURE,DAVISVILLE STRUCTURE,non-station,preserved non-station location,1
+DAVISVILLE TRACK & STR,DAVISVILLE TRACK & STR,non-station,preserved non-station location,1
+DAVISVILLE TRACK AND S,DAVISVILLE TRACK AND S,non-station,preserved non-station location,1
+DAVISVILLE YARD,DAVISVILLE YARD,non-station,preserved non-station location,41
+DAVISVILLE YARD (29 LA,DAVISVILLE YARD (29 LA,non-station,preserved non-station location,1
+DAVISVILLE YARD SPUR T,DAVISVILLE YARD SPUR T,non-station,preserved non-station location,1
+DON MILLS,DON MILLS,non-station,preserved non-station location,1
+DON  MILLS STATION,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION,DON MILLS STATION,station,station suffix removed,309
+DON MILLS STATION ( LE,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION (ENT,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION (LEA,DON MILLS STATION,station,station suffix removed,4
+DON MILLS STATION (PLA,DON MILLS STATION,station,station suffix removed,2
+DON MILLS STATION - AP,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION - LE,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION PLAT,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION(LEAV,DON MILLS STATION,station,station suffix removed,1
+DON MILLS STATION- PLA,DON MILLS STATION,station,station suffix removed,1
+DONLANDS STATION,DONLANDS STATION,station,station suffix removed,301
+DONLANDS TO GREENWOOD,DONLANDS TO GREENWOOD,non-station,preserved route-span or multi-location label,1
+DOWNSVIEW PARK STATION,DOWNSVIEW PARK STATION,station,station suffix removed,153
+DUFFERIN STATION,DUFFERIN STATION,station,station suffix removed,243
+DUNCAN SHOP,DUNCAN SHOP,non-station,preserved non-station location,1
+DUNCAN SHOPS,DUNCAN SHOPS,non-station,preserved non-station location,1
+DUNCAN SHOPS BRAKE SEC,DUNCAN SHOPS BRAKE SEC,non-station,preserved non-station location,1
+DUNCAN SUBSTATION,DUNCAN SUBSTATION,non-station,preserved non-station location,1
+DUNCAN WAREHOUSE,DUNCAN WAREHOUSE,non-station,preserved non-station location,1
+DUNDAS,DUNDAS,non-station,preserved non-station location,1
+DUNDAS APPROACHING,DUNDAS APPROACHING,non-station,preserved non-station location,1
+DUNDAS STATION,DUNDAS STATION,station,station suffix removed,501
+DUNDAS STATION (APPROA,DUNDAS STATION,station,station suffix removed,5
+DUNDAS STATION (EAST S,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION (ENTERI,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION (WEST S,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION - EAST,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION - ST CL,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION E/S,DUNDAS STATION,station,station suffix removed,5
+DUNDAS STATION EAST SI,DUNDAS STATION,station,station suffix removed,2
+DUNDAS STATION W/S,DUNDAS STATION,station,station suffix removed,4
+DUNDAS STATION WS,DUNDAS STATION,station,station suffix removed,1
+DUNDAS STATION/SUMMERH,DUNDAS STATION,station,station suffix removed,1
+DUNDAS WEST STATION,DUNDAS WEST STATION,station,station suffix removed,361
+DUNDAS WEST STATION (A,DUNDAS WEST STATION,station,station suffix removed,2
+DUNDAS WEST STATION (E,DUNDAS WEST STATION,station,station suffix removed,1
+DUNDAS WEST STATION (L,DUNDAS WEST STATION,station,station suffix removed,4
+DUNDAS WEST STATION -,DUNDAS WEST STATION,station,station suffix removed,2
+DUNDAS WEST STATION TO,DUNDAS WEST STATION TO,non-station,preserved route-span or multi-location label,1
+DUPONT - SPADINA YUS S,DUPONT - SPADINA YUS S,non-station,preserved non-station location,1
+DUPONT STATION,DUPONT STATION,station,station suffix removed,181
+DUPONT STATION (EXITIN,DUPONT STATION,station,station suffix removed,1
+DUPONT TO ST GEORGE,DUPONT TO ST GEORGE,non-station,preserved route-span or multi-location label,1
+EA BLOOR DANFORTH OSSI,EA BLOOR DANFORTH OSSI,non-station,preserved non-station location,2
+EARLY ACCESS CLOSURE F,EARLY ACCESS CLOSURE F,non-station,preserved non-station location,1
+EARLY CLOSURE,EARLY CLOSURE,non-station,preserved non-station location,1
+EARLY CLOSURE LINE 1 Y,EARLY CLOSURE LINE 1 Y,non-station,preserved non-station location,1
+EARLY CLOSURE: KIPLING,EARLY CLOSURE: KIPLING,non-station,preserved non-station location,1
+EGLINTON,EGLINTON,non-station,preserved non-station location,2
+EGLINTON BUS TERMINAL,EGLINTON BUS TERMINAL,non-station,preserved non-station location,2
+EGLINTON STATION,EGLINTON STATION,station,station suffix removed,660
+EGLINTON STATION (APPR,EGLINTON STATION,station,station suffix removed,2
+EGLINTON STATION (CRAS,EGLINTON STATION,station,station suffix removed,1
+EGLINTON STATION - FIN,EGLINTON STATION,station,station suffix removed,1
+EGLINTON STATION - PLA,EGLINTON STATION,station,station suffix removed,1
+EGLINTON STATION APPRO,EGLINTON STATION,station,station suffix removed,1
+EGLINTON STATION TO FI,EGLINTON STATION TO FI,non-station,preserved route-span or multi-location label,2
+EGLINTON TO FINCH,EGLINTON TO FINCH,non-station,preserved route-span or multi-location label,1
+EGLINTON TO LAWRENCE S,EGLINTON TO LAWRENCE S,non-station,preserved route-span or multi-location label,1
+EGLINTON WEST STATION,EGLINTON WEST STATION,station,station suffix removed,253
+EGLINTON WEST STATION(,EGLINTON WEST STATION,station,station suffix removed,1
+ENTERING - WARDEN STAT,ENTERING - WARDEN STAT,non-station,preserved non-station location,1
+ENTERING END - CASTLE,ENTERING END - CASTLE,non-station,preserved non-station location,1
+FINCH PLATFORM,FINCH STATION,station,platform suffix removed,1
+FINCH PLATFORM 2,FINCH STATION,station,platform suffix removed,1
+FINCH STATION,FINCH STATION,station,station suffix removed,791
+FINCH STATION  PLATFOR,FINCH STATION,station,station suffix removed,1
+FINCH STATION ( APPROA,FINCH STATION,station,station suffix removed,1
+FINCH STATION ( PLAT 2,FINCH STATION,station,station suffix removed,1
+FINCH STATION ( PLATFO,FINCH STATION,station,station suffix removed,5
+FINCH STATION (APPROAC,FINCH STATION,station,station suffix removed,1
+FINCH STATION (FINCH P,FINCH STATION,station,station suffix removed,1
+FINCH STATION (PLAT #1,FINCH STATION,station,station suffix removed,2
+FINCH STATION (PLAT #2,FINCH STATION,station,station suffix removed,1
+FINCH STATION (PLATFOR,FINCH STATION,station,station suffix removed,27
+FINCH STATION - 5697 Y,FINCH STATION,station,station suffix removed,1
+FINCH STATION - PLAT 1,FINCH STATION,station,station suffix removed,6
+FINCH STATION - PLAT 2,FINCH STATION,station,station suffix removed,2
+FINCH STATION - PLATFO,FINCH STATION,station,station suffix removed,18
+FINCH STATION - TT,FINCH STATION,station,station suffix removed,1
+FINCH STATION BUS BAY,FINCH STATION,station,station suffix removed,2
+FINCH STATION P1,FINCH STATION,station,station suffix removed,1
+FINCH STATION PLAT 2,FINCH STATION,station,station suffix removed,1
+FINCH STATION PLATFORM,FINCH STATION,station,station suffix removed,42
+FINCH STATION( TAIL TR,FINCH STATION,station,station suffix removed,1
+FINCH STATION(PLATFORM,FINCH STATION,station,station suffix removed,1
+FINCH STATION(PLATFROM,FINCH STATION,station,station suffix removed,1
+FINCH STATION- PLAT 1,FINCH STATION,station,station suffix removed,2
+FINCH STATION- PLATFOR,FINCH STATION,station,station suffix removed,1
+FINCH STATION TO ST GE,FINCH STATION TO ST GE,non-station,preserved route-span or multi-location label,1
+FINCH TAIL,FINCH TAIL,non-station,preserved non-station location,1
+FINCH TAIL #1,FINCH TAIL #1,non-station,preserved non-station location,1
+FINCH TAIL #2,FINCH TAIL #2,non-station,preserved non-station location,1
+FINCH TO EGLINTON,FINCH TO EGLINTON,non-station,preserved route-span or multi-location label,1
+FINCH TO EGLINTON STAT,FINCH TO EGLINTON STAT,non-station,preserved route-span or multi-location label,2
+FINCH TO ST CLAIR,FINCH TO ST CLAIR,non-station,preserved route-span or multi-location label,1
+FINCH TO ST. CLAIR,FINCH TO ST. CLAIR,non-station,preserved route-span or multi-location label,2
+FINCH WEST STATION,FINCH WEST STATION,station,station suffix removed,163
+FINCH WEST STATION (AP,FINCH WEST STATION,station,station suffix removed,1
+FINCH WEST STATION (EN,FINCH WEST STATION,station,station suffix removed,1
+FINCH WEST TO PIONEER,FINCH WEST TO PIONEER,non-station,preserved route-span or multi-location label,1
+FINCH WEST TO VMC,FINCH WEST TO VMC,non-station,preserved route-span or multi-location label,1
+GLENCAIRN STATION,GLENCAIRN STATION,station,station suffix removed,121
+GLENCAIRN STATION ( AP,GLENCAIRN STATION,station,station suffix removed,1
+GOLDEN MILE STATION (E,GOLDEN MILE STATION,station,station suffix removed,1
+GREENWOOD CAR HOUSE,GREENWOOD CAR HOUSE,non-station,preserved non-station location,1
+GREENWOOD CARHOUSE,GREENWOOD CARHOUSE,non-station,preserved non-station location,14
+GREENWOOD CARHOUSE - T,GREENWOOD CARHOUSE - T,non-station,preserved non-station location,1
+GREENWOOD COMPLEX,GREENWOOD COMPLEX,non-station,preserved non-station location,1
+GREENWOOD GATEHOUSE,GREENWOOD GATEHOUSE,non-station,preserved non-station location,1
+GREENWOOD PORTAL,GREENWOOD PORTAL,non-station,preserved non-station location,3
+GREENWOOD SHOP,GREENWOOD SHOP,non-station,preserved non-station location,2
+GREENWOOD SHOPS,GREENWOOD SHOPS,non-station,preserved non-station location,2
+GREENWOOD STATION,GREENWOOD STATION,station,station suffix removed,298
+GREENWOOD STATION (APP,GREENWOOD STATION,station,station suffix removed,2
+GREENWOOD STATION (LEA,GREENWOOD STATION,station,station suffix removed,2
+GREENWOOD TRACK BUILDI,GREENWOOD TRACK BUILDI,non-station,preserved non-station location,1
+GREENWOOD WOOD,GREENWOOD WOOD,non-station,preserved non-station location,1
+GREENWOOD WYE,GREENWOOD WYE,non-station,preserved non-station location,11
+GREENWOOD YARD,GREENWOOD YARD,non-station,preserved non-station location,119
+GREENWOOD YARD (ENTERI,GREENWOOD YARD (ENTERI,non-station,preserved non-station location,1
+GREENWOOD YARD ENTERIN,GREENWOOD YARD ENTERIN,non-station,preserved non-station location,1
+GREENWOOD YARD TRACK B,GREENWOOD YARD TRACK B,non-station,preserved non-station location,1
+"GREENWOOD YARD, SOUTH","GREENWOOD YARD, SOUTH",non-station,preserved non-station location,1
+GUNN BUILDING,GUNN BUILDING,non-station,preserved non-station location,2
+GUNN BUILDING - ELEVAT,GUNN BUILDING - ELEVAT,non-station,preserved non-station location,1
+HARVEY SHOP,HARVEY SHOP,non-station,preserved non-station location,1
+HIGH PARK STATION,HIGH PARK STATION,station,station suffix removed,195
+HIGH PARK STATION (LEA,HIGH PARK STATION,station,station suffix removed,1
+HIGHWAY 407,HIGHWAY 407,non-station,preserved non-station location,1
+HIGHWAY 407 STATION,HIGHWAY 407 STATION,station,station suffix removed,125
+HWY 407 STATION,HIGHWAY 407 STATION,station,explicit override,3
+HILLCREST - GUNN BUILD,HILLCREST - GUNN BUILD,non-station,preserved non-station location,1
+HILLCREST COMPLEX,HILLCREST COMPLEX,non-station,preserved non-station location,1
+HILLCREST GATEHOUSE,HILLCREST GATEHOUSE,non-station,preserved non-station location,1
+IMPERIAL ST (NORTH OF,IMPERIAL ST (NORTH OF,non-station,preserved non-station location,1
+INTERCHANGE WAY EE,INTERCHANGE WAY EE,non-station,preserved non-station location,1
+ISLINGTON CENTRE TRACK,ISLINGTON CENTRE TRACK,non-station,preserved non-station location,2
+ISLINGTON STATION,ISLINGTON STATION,station,station suffix removed,378
+ISLINGTON STATION ( AP,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION (APP,ISLINGTON STATION,station,station suffix removed,4
+ISLINGTON STATION (CEN,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION (ENT,ISLINGTON STATION,station,station suffix removed,3
+ISLINGTON STATION - KI,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION AND,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION APPR,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION LEAV,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION( LEA,ISLINGTON STATION,station,station suffix removed,1
+ISLINGTON STATION TO K,ISLINGTON STATION TO K,non-station,preserved route-span or multi-location label,1
+ISLINGTON TO COXWELL S,ISLINGTON TO COXWELL S,non-station,preserved route-span or multi-location label,1
+ISLINGTON TO HIGH PARK,ISLINGTON TO HIGH PARK,non-station,preserved route-span or multi-location label,1
+JANE AND HWY 407,JANE AND HWY 407,non-station,preserved non-station location,1
+JANE STATION,JANE STATION,station,station suffix removed,237
+JANE STATION (ENTERING,JANE STATION,station,station suffix removed,2
+JANE STATION (LEAVING),JANE STATION,station,station suffix removed,1
+JANE STATION AND HIGHW,JANE STATION,station,station suffix removed,1
+JANE STATION TO KIPLIN,JANE STATION TO KIPLIN,non-station,preserved route-span or multi-location label,1
+JANE STATION TO OSSING,JANE STATION TO OSSING,non-station,preserved route-span or multi-location label,3
+JANE TO KEELE STATIONS,JANE TO KEELE STATIONS,non-station,preserved route-span or multi-location label,1
+JANE TO OSSINGTON,JANE TO OSSINGTON,non-station,preserved route-span or multi-location label,4
+JANE TO ST GEORGE STAT,JANE TO ST GEORGE STAT,non-station,preserved route-span or multi-location label,1
+KEELE,KEELE,non-station,preserved non-station location,1
+KEELE STATION,KEELE STATION,station,station suffix removed,418
+KEELE STATION (APPROAC,KEELE STATION,station,station suffix removed,2
+KEELE STATION (ENTERIN,KEELE STATION,station,station suffix removed,2
+KEELE STATION (LEAVING,KEELE STATION,station,station suffix removed,7
+KEELE STATION (RT - 76,KEELE STATION,station,station suffix removed,1
+KEELE STATION - APPROA,KEELE STATION,station,station suffix removed,1
+KEELE STATION LEAVING,KEELE STATION,station,station suffix removed,1
+KEELE TO OSSINGTON,KEELE TO OSSINGTON,non-station,preserved route-span or multi-location label,1
+KEELE YARD,KEELE YARD,non-station,preserved non-station location,11
+KENNEDY,KENNEDY,non-station,preserved non-station location,1
+KENNEDY BD CROSSOVER,KENNEDY BD CROSSOVER,non-station,preserved non-station location,1
+KENENDY STATION,KENNEDY STATION,station,explicit override,1
+KENNEDY BD STATION,KENNEDY STATION,station,station suffix removed,866
+KENNEDY BD STATION #1,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION ( L,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION ( P,KENNEDY STATION,station,station suffix removed,2
+KENNEDY BD STATION (AP,KENNEDY STATION,station,station suffix removed,10
+KENNEDY BD STATION (KE,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION (LE,KENNEDY STATION,station,station suffix removed,2
+KENNEDY BD STATION (PL,KENNEDY STATION,station,station suffix removed,21
+KENNEDY BD STATION - P,KENNEDY STATION,station,station suffix removed,26
+KENNEDY BD STATION - T,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION APP,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION PAL,KENNEDY STATION,station,station suffix removed,2
+KENNEDY BD STATION PL,KENNEDY STATION,station,station suffix removed,3
+KENNEDY BD STATION PLA,KENNEDY STATION,station,station suffix removed,23
+KENNEDY BD STATION TAI,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION [PL,KENNEDY STATION,station,station suffix removed,1
+KENNEDY BD STATION- PL,KENNEDY STATION,station,station suffix removed,2
+KENNEDY ECLRT STATION,KENNEDY STATION,station,explicit override,1
+KENNEDY PLATFORM 2,KENNEDY STATION,station,platform suffix removed,2
+KENNEDY STATION,KENNEDY STATION,station,station suffix removed,66
+KENNEDY STATION (APPRO,KENNEDY STATION,station,station suffix removed,1
+KENNEDY STATION - PASS,KENNEDY STATION,station,station suffix removed,1
+KENNEDY STATION PLATFO,KENNEDY STATION,station,station suffix removed,1
+KENNEDY STN TAIL TRACK,KENNEDY STN TAIL TRACK,non-station,preserved non-station location,1
+KENNEDY TO VICTORIA PA,KENNEDY TO VICTORIA PA,non-station,preserved route-span or multi-location label,1
+KENNEDY TO WARDEN,KENNEDY TO WARDEN,non-station,preserved route-span or multi-location label,1
+KING,KING,non-station,preserved non-station location,1
+KING COMMERCE COURT,KING COMMERCE COURT,non-station,preserved non-station location,3
+KING STATION,KING STATION,station,station suffix removed,306
+KING STATION (200 FEET,KING STATION,station,station suffix removed,1
+KING STATION (APOROACH,KING STATION,station,station suffix removed,1
+KING STATION (APPROACH,KING STATION,station,station suffix removed,1
+KING STATION (COMMERCE,KING STATION,station,station suffix removed,3
+KING STATION 1,KING STATION,station,station suffix removed,1
+KING STATION APPROACHI,KING STATION,station,station suffix removed,1
+KING STATION COMMERCE,KING STATION,station,station suffix removed,1
+KING TO OSGOODE,KING TO OSGOODE,non-station,preserved route-span or multi-location label,1
+KING TO UNION,KING TO UNION,non-station,preserved route-span or multi-location label,1
+KING TO UNION STATION,KING TO UNION STATION,non-station,preserved route-span or multi-location label,1
+KING TO UNION STATIONS,KING TO UNION STATIONS,non-station,preserved route-span or multi-location label,1
+KIPLING,KIPLING,non-station,preserved non-station location,1
+KIPLING PLAT #2,KIPLING PLAT #2,non-station,preserved non-station location,1
+KILPING ( PLATFORM 2),KIPLING STATION,station,explicit override,1
+KIPLING BD STATION,KIPLING STATION,station,station suffix removed,1
+KIPLING BD STATION - P,KIPLING STATION,station,station suffix removed,1
+KIPLING PLATFORM,KIPLING STATION,station,platform suffix removed,1
+KIPLING PLATFORM # 1,KIPLING STATION,station,platform suffix removed,1
+KIPLING STATION,KIPLING STATION,station,station suffix removed,783
+KIPLING STATION ( APPR,KIPLING STATION,station,station suffix removed,2
+KIPLING STATION ( PLAT,KIPLING STATION,station,station suffix removed,4
+KIPLING STATION ( TAIL,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION (APPRO,KIPLING STATION,station,station suffix removed,7
+KIPLING STATION (DEPAR,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION (ENTER,KIPLING STATION,station,station suffix removed,4
+KIPLING STATION (EXITI,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION (LEAVI,KIPLING STATION,station,station suffix removed,3
+KIPLING STATION (PLATF,KIPLING STATION,station,station suffix removed,12
+KIPLING STATION (TAIL,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION - PLAT,KIPLING STATION,station,station suffix removed,20
+KIPLING STATION - TAIL,KIPLING STATION,station,station suffix removed,2
+KIPLING STATION - [PLA,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION APPROA,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION P2,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION PLATFO,KIPLING STATION,station,station suffix removed,17
+KIPLING STATION PLATFR,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION TAIL T,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION [KIPLI,KIPLING STATION,station,station suffix removed,1
+KIPLING STATION- PLATF,KIPLING STATION,station,station suffix removed,2
+KIPLING STATION TO HIG,KIPLING STATION TO HIG,non-station,preserved route-span or multi-location label,1
+KIPLING STATION TO ISL,KIPLING STATION TO ISL,non-station,preserved route-span or multi-location label,2
+KIPLING STATION TO JAN,KIPLING STATION TO JAN,non-station,preserved route-span or multi-location label,1
+KIPLING TAIL 2,KIPLING TAIL 2,non-station,preserved non-station location,1
+KIPLING TO ISLINGTON S,KIPLING TO ISLINGTON S,non-station,preserved route-span or multi-location label,2
+KIPLING TO ISLINTON ST,KIPLING TO ISLINTON ST,non-station,preserved route-span or multi-location label,1
+KIPLING TO JANE,KIPLING TO JANE,non-station,preserved route-span or multi-location label,1
+KIPLING TO JANE STATIO,KIPLING TO JANE STATIO,non-station,preserved route-span or multi-location label,1
+KIPLING TO KEELE,KIPLING TO KEELE,non-station,preserved route-span or multi-location label,2
+LANSDOWN TO ISLINGTON,LANSDOWN TO ISLINGTON,non-station,preserved route-span or multi-location label,1
+LANSDOWNE,LANSDOWNE,non-station,preserved non-station location,1
+LANDSDOWNE STATION,LANSDOWNE STATION,station,explicit override,1
+LANSDOWNE STATION,LANSDOWNE STATION,station,station suffix removed,180
+LANSDOWNE STATION APPR,LANSDOWNE STATION,station,station suffix removed,1
+LAWRENCE  STATION,LAWRENCE STATION,station,station suffix removed,1
+LAWRENCE STATION,LAWRENCE STATION,station,station suffix removed,314
+LAWRENCE STATION (APPR,LAWRENCE STATION,station,station suffix removed,2
+LAWRENCE STATION APPRO,LAWRENCE STATION,station,station suffix removed,1
+LAWRENCE STATION TO YO,LAWRENCE STATION TO YO,non-station,preserved route-span or multi-location label,1
+LAWRENCE WEST CT,LAWRENCE WEST CT,non-station,preserved non-station location,1
+LAWRENCE WEST STATION,LAWRENCE WEST STATION,station,station suffix removed,250
+LAWRENCE WEST TO SHEPP,LAWRENCE WEST TO SHEPP,non-station,preserved route-span or multi-location label,1
+LAWRENCE WEST TO ST AN,LAWRENCE WEST TO ST AN,non-station,preserved route-span or multi-location label,1
+LEASIDE STATION,LEASIDE STATION,station,station suffix removed,5
+LEAVING KIPLING STATIO,LEAVING KIPLING STATIO,non-station,preserved non-station location,1
+LEAVING SHEPPARD STATI,LEAVING SHEPPARD STATI,non-station,preserved non-station location,1
+LESLIE STATION,LESLIE STATION,station,station suffix removed,130
+LESLIE STATION ( APPRO,LESLIE STATION,station,station suffix removed,1
+LESLIE STATION (APPROA,LESLIE STATION,station,station suffix removed,2
+LESLIE STATION - APPRO,LESLIE STATION,station,station suffix removed,1
+LESLIE STATION - BUS B,LESLIE STATION,station,station suffix removed,1
+LESLIE STATION LEAVING,LESLIE STATION,station,station suffix removed,1
+LIEN 1 - YONGE-UNIVERS,LIEN 1 - YONGE-UNIVERS,non-station,preserved non-station location,1
+LINE 1,LINE 1,non-station,preserved non-station location,3
+LINE 1 - EARLY ACCESS,LINE 1 - EARLY ACCESS,non-station,preserved non-station location,1
+LINE 1 - YONGE - UNIVE,LINE 1 - YONGE - UNIVE,non-station,preserved non-station location,2
+LINE 1 - YONGE UNIVERS,LINE 1 - YONGE UNIVERS,non-station,preserved non-station location,11
+LINE 1 - YONGE-UNIVERS,LINE 1 - YONGE-UNIVERS,non-station,preserved non-station location,26
+LINE 1 - YONGE-UNIVSER,LINE 1 - YONGE-UNIVSER,non-station,preserved non-station location,2
+LINE 1 - YONGE/UNIVERS,LINE 1 - YONGE/UNIVERS,non-station,preserved non-station location,1
+LINE 1 AND 2 - YONGE U,LINE 1 AND 2 - YONGE U,non-station,preserved non-station location,1
+LINE 1 EARLY ACCESS CL,LINE 1 EARLY ACCESS CL,non-station,preserved non-station location,1
+LINE 1 SUBWAY,LINE 1 SUBWAY,non-station,preserved non-station location,1
+LINE 1 YONGE - UNIVERS,LINE 1 YONGE - UNIVERS,non-station,preserved non-station location,2
+LINE 1 YONGE UNIVERSIT,LINE 1 YONGE UNIVERSIT,non-station,preserved non-station location,27
+LINE 1 YONGE- UNIVERSI,LINE 1 YONGE- UNIVERSI,non-station,preserved non-station location,4
+LINE 1 YONGE-UNIVERIST,LINE 1 YONGE-UNIVERIST,non-station,preserved non-station location,1
+LINE 1 YONGE-UNIVERSIT,LINE 1 YONGE-UNIVERSIT,non-station,preserved non-station location,8
+LINE 1 YUS / LINE 2 BD,LINE 1 YUS / LINE 2 BD,non-station,preserved non-station location,1
+LINE 1 YUS AND LINE 2,LINE 1 YUS AND LINE 2,non-station,preserved non-station location,1
+LINE 1- YONGE UNIVERSI,LINE 1- YONGE UNIVERSI,non-station,preserved non-station location,12
+LINE 1: YONGE-UNIVERIS,LINE 1: YONGE-UNIVERIS,non-station,preserved non-station location,1
+LINE 2,LINE 2,non-station,preserved non-station location,2
+LINE 2 - BLOOR - DANFO,LINE 2 - BLOOR - DANFO,non-station,preserved non-station location,2
+LINE 2 - BLOOR DANFORT,LINE 2 - BLOOR DANFORT,non-station,preserved non-station location,2
+LINE 2 - BLOOR-DANFORT,LINE 2 - BLOOR-DANFORT,non-station,preserved non-station location,15
+LINE 2 - BLOOR-DANFOTH,LINE 2 - BLOOR-DANFOTH,non-station,preserved non-station location,1
+LINE 2 BLOOR - DANFORT,LINE 2 BLOOR - DANFORT,non-station,preserved non-station location,2
+LINE 2 BLOOR DANFORTH,LINE 2 BLOOR DANFORTH,non-station,preserved non-station location,9
+LINE 2 BLOOR- DANFORTH,LINE 2 BLOOR- DANFORTH,non-station,preserved non-station location,2
+LINE 2 BLOOR-DANFORTH,LINE 2 BLOOR-DANFORTH,non-station,preserved non-station location,6
+LINE 2 OPEN CUT AREAS,LINE 2 OPEN CUT AREAS,non-station,preserved non-station location,1
+LINE 2- BLOOR DANFORTH,LINE 2- BLOOR DANFORTH,non-station,preserved non-station location,6
+LINE 2: BLOOR-DANFORTH,LINE 2: BLOOR-DANFORTH,non-station,preserved non-station location,1
+LINE 4 SHEPPARD YONGE,LINE 4 SHEPPARD YONGE,non-station,preserved non-station location,1
+LINE1 - YONGE-UNIVERSI,LINE1 - YONGE-UNIVERSI,non-station,preserved non-station location,1
+LINE1 - YONGE-UNIVSERS,LINE1 - YONGE-UNIVSERS,non-station,preserved non-station location,1
+LINE1 - YOUNGE-UNIVERS,LINE1 - YOUNGE-UNIVERS,non-station,preserved non-station location,1
+LYTTON EE,LYTTON EE,non-station,preserved non-station location,1
+MACDONALD CARTIER EE,MACDONALD CARTIER EE,non-station,preserved non-station location,3
+MACDONALD CARTIER EMER,MACDONALD CARTIER EMER,non-station,preserved non-station location,2
+MAIN STATION,MAIN STREET STATION,station,explicit override,3
+MAIN STREET STATION,MAIN STREET STATION,station,station suffix removed,337
+MAIN STREET STATION (A,MAIN STREET STATION,station,station suffix removed,1
+MAIN STREET STATION (L,MAIN STREET STATION,station,station suffix removed,2
+MAINLINE STORAGE LOG,MAINLINE STORAGE LOG,non-station,preserved non-station location,1
+MALVERN GARAGE,MALVERN GARAGE,non-station,preserved non-station location,1
+MARKDALE EE,MARKDALE EE,non-station,preserved non-station location,1
+MARKDALE EMERGENCY EXI,MARKDALE EMERGENCY EXI,non-station,preserved non-station location,1
+MASSEY CREEK EE,MASSEY CREEK EE,non-station,preserved non-station location,1
+MCBRIEN BUILDING,MCBRIEN BUILDING,non-station,preserved non-station location,4
+MCCOWAN YARD,MCCOWAN YARD,non-station,preserved non-station location,2
+MCDONALD CARTIER EE,MCDONALD CARTIER EE,non-station,preserved non-station location,1
+MORNINGSIDE AND LAWREN,MORNINGSIDE AND LAWREN,non-station,preserved non-station location,1
+MOUNT DENNIS DIVISION,MOUNT DENNIS DIVISION,non-station,preserved non-station location,1
+MUSEUM - OSGOODE,MUSEUM - OSGOODE,non-station,preserved non-station location,1
+MUSEUM STATION,MUSEUM STATION,station,station suffix removed,158
+MUSEUM STATION',MUSEUM STATION,station,station suffix removed,1
+N/END YORK MILLS TO S/,N/END YORK MILLS TO S/,non-station,preserved route-span or multi-location label,2
+N/O COLLEGE TO S/END S,N/O COLLEGE TO S/END S,non-station,preserved route-span or multi-location label,1
+N/O FINCH  TO S/O NORT,N/O FINCH TO S/O NORT,non-station,preserved route-span or multi-location label,1
+N/O FINCH TO S/O NORTH,N/O FINCH TO S/O NORTH,non-station,preserved route-span or multi-location label,1
+N/O LAWRENCE WEST STAT,N/O LAWRENCE WEST STAT,non-station,preserved non-station location,1
+NORTH HOSTLER - FIRE D,NORTH HOSTLER - FIRE D,non-station,preserved non-station location,1
+NORTH YORK CENTRE,NORTH YORK CENTRE,non-station,preserved non-station location,7
+NORTH YORK CENTRE STAT,NORTH YORK CENTRE STAT,non-station,preserved non-station location,20
+NORTH YORK CTR STATION,NORTH YORK CENTRE STATION,station,explicit override,176
+NORTH YORK STATION,NORTH YORK CENTRE STATION,station,explicit override,2
+OLD MILL STATION,OLD MILL STATION,station,station suffix removed,187
+OLD MILL STATION (APPR,OLD MILL STATION,station,station suffix removed,1
+OLD MILL STATION (ENTE,OLD MILL STATION,station,station suffix removed,6
+OLD MILL STATION (LEAV,OLD MILL STATION,station,station suffix removed,1
+OLD MILLS STATION,OLD MILL STATION,station,explicit override,1
+OPEN CUT AREAS,OPEN CUT AREAS,non-station,preserved non-station location,1
+OSGOODE POCKET,OSGOODE POCKET,non-station,preserved non-station location,2
+OSGOODE STATION,OSGOODE STATION,station,station suffix removed,223
+OSGOODE STATION (ENTER,OSGOODE STATION,station,station suffix removed,1
+OSGOODE STATION TO COL,OSGOODE STATION TO COL,non-station,preserved route-span or multi-location label,1
+OSGOODE TO BLOOR,OSGOODE TO BLOOR,non-station,preserved route-span or multi-location label,1
+OSGOODE TO COLLEGE,OSGOODE TO COLLEGE,non-station,preserved route-span or multi-location label,2
+OSSINGTON ( APPROACHIN,OSSINGTON ( APPROACHIN,non-station,preserved non-station location,1
+OSSINGTON CENTRE TRACK,OSSINGTON CENTRE TRACK,non-station,preserved non-station location,5
+OSSINGTON STATION,OSSINGTON STATION,station,station suffix removed,316
+OSSINGTON STATION (APP,OSSINGTON STATION,station,station suffix removed,2
+OSSINGTON STATION (LEA,OSSINGTON STATION,station,station suffix removed,4
+OSSINGTON STATION - ST,OSSINGTON STATION,station,station suffix removed,3
+OSSINGTON STATION TOWA,OSSINGTON STATION,station,station suffix removed,1
+OSSINGTON STATION TO S,OSSINGTON STATION TO S,non-station,preserved route-span or multi-location label,1
+OSSINGTON TO JANE,OSSINGTON TO JANE,non-station,preserved route-span or multi-location label,1
+OSSINGTON TO KEELE STA,OSSINGTON TO KEELE STA,non-station,preserved route-span or multi-location label,1
+OSSINGTON TO ST GEORGE,OSSINGTON TO ST GEORGE,non-station,preserved route-span or multi-location label,2
+PAPE,PAPE,non-station,preserved non-station location,1
+PAPE STATION,PAPE STATION,station,station suffix removed,234
+PAPE STATION (APPROACH,PAPE STATION,station,station suffix removed,1
+PIONEER VILLAGE AND VA,PIONEER VILLAGE AND VA,non-station,preserved non-station location,1
+PIONEER VILLAGE STATIO,PIONEER VILLAGE STATIO,non-station,preserved non-station location,129
+PIONEER VILLAGE TO VAU,PIONEER VILLAGE TO VAU,non-station,preserved route-span or multi-location label,1
+QUEEN ALBERT,QUEEN ALBERT,non-station,preserved non-station location,2
+QUEEN QUAY STATION,QUEEN QUAY STATION,station,station suffix removed,1
+QUEEN STATION,QUEEN STATION,station,station suffix removed,306
+QUEEN STATION (EAST SI,QUEEN STATION,station,station suffix removed,3
+QUEEN STATION (WEST SI,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION - ALBERT,QUEEN STATION,station,station suffix removed,2
+QUEEN STATION - EAST S,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION - W/S,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION - WEST S,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION E/S,QUEEN STATION,station,station suffix removed,3
+QUEEN STATION WEST SID,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION- EAST SI,QUEEN STATION,station,station suffix removed,1
+QUEEN STATION TO ST AN,QUEEN STATION TO ST AN,non-station,preserved route-span or multi-location label,1
+QUEEN TO MUSEUM STATIO,QUEEN TO MUSEUM STATIO,non-station,preserved route-span or multi-location label,1
+QUEEN'S PARK STATION,QUEEN'S PARK STATION,station,station suffix removed,208
+QUEEN'S PARK STATION (,QUEEN'S PARK STATION,station,station suffix removed,4
+QUEENS PARK STATION,QUEEN'S PARK STATION,station,explicit override,1
+QUEENS QUAY STATION,QUEENS QUAY STATION,station,station suffix removed,1
+ROSEDALE STATION,ROSEDALE STATION,station,station suffix removed,245
+ROSEDALE STATION (APPR,ROSEDALE STATION,station,station suffix removed,1
+ROSEDALE STATION (ENTE,ROSEDALE STATION,station,station suffix removed,1
+ROSEDALE-WELLESLEY STA,ROSEDALE-WELLESLEY STA,non-station,preserved non-station location,1
+ROYAL YORK STATION,ROYAL YORK STATION,station,station suffix removed,250
+ROYAL YORK STATION (AP,ROYAL YORK STATION,station,station suffix removed,1
+ROYAL YORK TO DONLANDS,ROYAL YORK TO DONLANDS,non-station,preserved route-span or multi-location label,1
+RUNNYMEDE STATION,RUNNYMEDE STATION,station,station suffix removed,174
+RUNNYMEDE STATION (LEA,RUNNYMEDE STATION,station,station suffix removed,1
+RUNNYMEDE STATION -  A,RUNNYMEDE STATION,station,station suffix removed,1
+RUSSELL SUBSTATION,RUSSELL SUBSTATION,non-station,preserved non-station location,1
+SCABOROUGH TOWN CENTRE,SCABOROUGH TOWN CENTRE,non-station,preserved non-station location,1
+SCARBOROUGH CENTRE STA,SCARBOROUGH CENTRE STA,non-station,preserved non-station location,1
+SCARBOROUGH CTR STATIO,SCARBOROUGH CTR STATIO,non-station,preserved non-station location,9
+SCARBOROUGH TOWN CENTE,SCARBOROUGH TOWN CENTE,non-station,preserved non-station location,1
+SCARBOROUGH TOWN CENTR,SCARBOROUGH TOWN CENTR,non-station,preserved non-station location,2
+SHEPPARD - YONGE STATI,SHEPPARD - YONGE STATI,non-station,preserved non-station location,1
+SHEPPARD  AND YORK MIL,SHEPPARD AND YORK MIL,non-station,preserved non-station location,1
+SHEPPARD HUB,SHEPPARD HUB,non-station,preserved non-station location,1
+SHEPPARD SIGNAL POWER,SHEPPARD SIGNAL POWER,non-station,preserved non-station location,1
+SHEPPARD STATION TO CO,SHEPPARD STATION TO CO,non-station,preserved route-span or multi-location label,2
+SHEPPARD STATION TO YO,SHEPPARD STATION TO YO,non-station,preserved route-span or multi-location label,1
+SHEPPARD SUBSTATION,SHEPPARD SUBSTATION,non-station,preserved non-station location,1
+SHEPPARD TAIL,SHEPPARD TAIL,non-station,preserved non-station location,1
+SHEPPARD TO COLLEGE ST,SHEPPARD TO COLLEGE ST,non-station,preserved route-span or multi-location label,1
+SHEPPARD TO EGLINTON,SHEPPARD TO EGLINTON,non-station,preserved route-span or multi-location label,1
+SHEPPARD TO EGLINTON L,SHEPPARD TO EGLINTON L,non-station,preserved route-span or multi-location label,1
+SHEPPARD WEST - FINCH,SHEPPARD WEST - FINCH,non-station,preserved non-station location,1
+SHEPPARD WEST - LAWREN,SHEPPARD WEST - LAWREN,non-station,preserved non-station location,1
+SHEPPARD WEST STATION,SHEPPARD WEST STATION,station,station suffix removed,338
+SHEPPARD WEST TO FINCH,SHEPPARD WEST TO FINCH,non-station,preserved route-span or multi-location label,1
+SHEPPARD WEST TO WILSO,SHEPPARD WEST TO WILSO,non-station,preserved route-span or multi-location label,1
+SHEPPARD- YONGE STATIO,SHEPPARD- YONGE STATIO,non-station,preserved non-station location,1
+SHEPPARD-YONGE,SHEPPARD-YONGE,non-station,preserved non-station location,1
+SHEPPARD STATION,SHEPPARD-YONGE STATION,station,explicit override,281
+SHEPPARD STATION (APPR,SHEPPARD-YONGE STATION,station,explicit override,4
+SHEPPARD STATION - APP,SHEPPARD-YONGE STATION,station,explicit override,1
+SHEPPARD YONGE STATION,SHEPPARD-YONGE STATION,station,explicit override,1
+SHEPPARD-YONGE STATION,SHEPPARD-YONGE STATION,station,station suffix removed,306
+SHEPPARD-YONGE TAIL TR,SHEPPARD-YONGE TAIL TR,non-station,preserved non-station location,2
+SHEPPARDSTATION,SHEPPARDSTATION,non-station,preserved non-station location,1
+SHERBOURNE STATION,SHERBOURNE STATION,station,station suffix removed,324
+SHPPARD STATION,SHPPARD STATION,station,station suffix removed,1
+SHPPARD STATION TO COL,SHPPARD STATION TO COL,non-station,preserved route-span or multi-location label,1
+SOUTH HOSTLER,SOUTH HOSTLER,non-station,preserved non-station location,4
+SPADINA BD STATION,SPADINA STATION,station,station suffix removed,290
+SPADINA STATION,SPADINA STATION,station,station suffix removed,43
+SPADINA YUS STATION,SPADINA STATION,station,station suffix removed,215
+SPADINA YUS STATION- K,SPADINA STATION,station,station suffix removed,1
+SPADINA TO ST GEORGE B,SPADINA TO ST GEORGE B,non-station,preserved route-span or multi-location label,1
+SPADINA YUS STATION TO,SPADINA YUS STATION TO,non-station,preserved route-span or multi-location label,1
+ST ANDREW,ST ANDREW,non-station,preserved non-station location,1
+ST ANDREW STATION,ST ANDREW STATION,station,station suffix removed,195
+ST ANDREW STATION - ST,ST ANDREW STATION,station,station suffix removed,2
+ST ANDREW STATION - UN,ST ANDREW STATION,station,station suffix removed,1
+ST. ANDREW STATION,ST ANDREW STATION,station,explicit override,7
+ST ANDREW STATION TO S,ST ANDREW STATION TO S,non-station,preserved route-span or multi-location label,4
+ST ANDREW STATION TO U,ST ANDREW STATION TO U,non-station,preserved route-span or multi-location label,1
+ST ANDREW TO ST CLAIR,ST ANDREW TO ST CLAIR,non-station,preserved route-span or multi-location label,1
+ST ANDREW TO ST GEORGE,ST ANDREW TO ST GEORGE,non-station,preserved route-span or multi-location label,3
+ST  ANDREW TO UNION,ST ANDREW TO UNION,non-station,preserved route-span or multi-location label,1
+ST CLAIR,ST CLAIR,non-station,preserved non-station location,1
+ST CLAIR E OF YONGE,ST CLAIR E OF YONGE,non-station,preserved non-station location,1
+ST CLAIR STATION,ST CLAIR STATION,station,station suffix removed,406
+ST CLAIR STATION (ENTE,ST CLAIR STATION,station,station suffix removed,1
+ST CLAIR STATION (LEAV,ST CLAIR STATION,station,station suffix removed,1
+ST CLAIR STATION - FIN,ST CLAIR STATION,station,station suffix removed,1
+ST CLAIR STATION - UPP,ST CLAIR STATION,station,station suffix removed,1
+ST. CLAIR STATION,ST CLAIR STATION,station,explicit override,9
+ST CLAIR STATION TO CO,ST CLAIR STATION TO CO,non-station,preserved route-span or multi-location label,1
+ST CLAIR TO ST ANDREW,ST CLAIR TO ST ANDREW,non-station,preserved route-span or multi-location label,1
+ST CLAIR TO YORK MILLS,ST CLAIR TO YORK MILLS,non-station,preserved route-span or multi-location label,1
+ST CLAIR WEST,ST CLAIR WEST,non-station,preserved non-station location,1
+ST CLAIR WEST AUTOMATI,ST CLAIR WEST AUTOMATI,non-station,preserved non-station location,1
+ST CLAIR WEST STATION,ST CLAIR WEST STATION,station,station suffix removed,310
+ST. CLAIR WEST STATION,ST CLAIR WEST STATION,station,explicit override,9
+ST CLAIR WEST TO ST AN,ST CLAIR WEST TO ST AN,non-station,preserved route-span or multi-location label,4
+ST GEORGE (YUS) STATIO,ST GEORGE (YUS) STATIO,non-station,preserved non-station location,1
+ST GEORGE - DUPONT STA,ST GEORGE - DUPONT STA,non-station,preserved non-station location,1
+ST GEORGE BD STATION,ST GEORGE STATION,station,station suffix removed,324
+ST GEORGE BD STATION (,ST GEORGE STATION,station,station suffix removed,4
+ST GEORGE BD STATION-B,ST GEORGE STATION,station,station suffix removed,1
+ST GEORGE STATION,ST GEORGE STATION,station,station suffix removed,9
+ST GEORGE STATION - OS,ST GEORGE STATION,station,station suffix removed,1
+ST GEORGE YU STATION,ST GEORGE STATION,station,explicit override,1
+ST GEORGE YUS STATION,ST GEORGE STATION,station,station suffix removed,351
+ST. GEORGE STATION,ST GEORGE STATION,station,explicit override,16
+ST GEORGE  STATION TO,ST GEORGE STATION TO,non-station,preserved route-span or multi-location label,1
+ST GEORGE TO BROADVIEW,ST GEORGE TO BROADVIEW,non-station,preserved route-span or multi-location label,1
+ST GEORGE TO LAWRENCE,ST GEORGE TO LAWRENCE,non-station,preserved route-span or multi-location label,1
+ST GEORGE TO SPADINA,ST GEORGE TO SPADINA,non-station,preserved route-span or multi-location label,1
+ST PATRICK STATION,ST PATRICK STATION,station,station suffix removed,184
+ST PATRICK STATION (LE,ST PATRICK STATION,station,station suffix removed,1
+ST. PATRICK STATION,ST PATRICK STATION,station,explicit override,5
+ST PATRICK STATION TO,ST PATRICK STATION TO,non-station,preserved route-span or multi-location label,1
+ST. CLAIR TO BLOOR,ST. CLAIR TO BLOOR,non-station,preserved route-span or multi-location label,1
+ST. CLAIR WEST,ST. CLAIR WEST,non-station,preserved non-station location,1
+ST. CLAIR WEST TO ST.,ST. CLAIR WEST TO ST.,non-station,preserved route-span or multi-location label,1
+ST. GEORGE TO ST. ANDR,ST. GEORGE TO ST. ANDR,non-station,preserved route-span or multi-location label,2
+STC,STC,non-station,preserved non-station location,1
+STR. CLAIR WEST STATIO,STR. CLAIR WEST STATIO,non-station,preserved non-station location,1
+SUBWAY CLOSURE,SUBWAY CLOSURE,non-station,preserved non-station location,1
+SUBWAY CLOSURE: KIPLIN,SUBWAY CLOSURE: KIPLIN,non-station,preserved non-station location,2
+SUBWAY CLOSURE: LAWREN,SUBWAY CLOSURE: LAWREN,non-station,preserved non-station location,1
+SUBWAY OPS BLDG,SUBWAY OPS BLDG,non-station,preserved non-station location,1
+SUBWAY OPS BUILDING,SUBWAY OPS BUILDING,non-station,preserved non-station location,1
+SUBWAY: LINE 1 (YONGE-,SUBWAY: LINE 1 (YONGE-,non-station,preserved non-station location,1
+SUMMERHILL STATION,SUMMERHILL STATION,station,station suffix removed,166
+SYSTEM WIDE,SYSTEM WIDE,non-station,preserved non-station location,2
+SYSTEMWIDE,SYSTEMWIDE,non-station,preserved non-station location,2
+TEDDINGTON EE,TEDDINGTON EE,non-station,preserved non-station location,3
+THE POND EMERGENCY EXI,THE POND EMERGENCY EXI,non-station,preserved non-station location,1
+TMU STATION,TMU STATION,station,station suffix removed,49
+TMU STATION (APPROACHI,TMU STATION,station,station suffix removed,1
+TORO RD EE,TORO RD EE,non-station,preserved non-station location,1
+TORONTO TRANSIT COMMII,TORONTO TRANSIT COMMII,non-station,preserved non-station location,1
+TORONTO TRANSIT COMMIS,TORONTO TRANSIT COMMIS,non-station,preserved non-station location,52
+TOROTOTO TRANSIT COMMI,TOROTOTO TRANSIT COMMI,non-station,preserved non-station location,1
+TRACK ACTIVIVITY LOG,TRACK ACTIVIVITY LOG,non-station,preserved non-station location,1
+TRACK LEVEL ACTIVITY,TRACK LEVEL ACTIVITY,non-station,preserved non-station location,1
+TRANSIT CONTROL,TRANSIT CONTROL,non-station,preserved non-station location,1
+TRANSIT CONTROL CENTRE,TRANSIT CONTROL CENTRE,non-station,preserved non-station location,1
+UNION,UNION,non-station,preserved non-station location,1
+UNION - TO ST ANDREW,UNION - TO ST ANDREW,non-station,preserved route-span or multi-location label,1
+UNION CENTER TRACK,UNION CENTER TRACK,non-station,preserved non-station location,1
+UNION STATION,UNION STATION,station,station suffix removed,473
+UNION STATION ( TOWARD,UNION STATION,station,station suffix removed,1
+UNION STATION (B/W),UNION STATION,station,station suffix removed,1
+UNION STATION (CENTRE,UNION STATION,station,station suffix removed,1
+UNION STATION (ENTERIN,UNION STATION,station,station suffix removed,2
+UNION STATION (TOWARDS,UNION STATION,station,station suffix removed,17
+UNION STATION (UNIVERS,UNION STATION,station,station suffix removed,1
+UNION STATION (YONGE L,UNION STATION,station,station suffix removed,1
+UNION STATION (YONGE P,UNION STATION,station,station suffix removed,1
+UNION STATION - BOOTH,UNION STATION,station,station suffix removed,1
+UNION STATION - KING,UNION STATION,station,station suffix removed,1
+UNION STATION - ST AND,UNION STATION,station,station suffix removed,5
+UNION STATION 1,UNION STATION,station,station suffix removed,1
+UNION STATION TOWARD K,UNION STATION,station,station suffix removed,1
+UNION STATION TOWARD S,UNION STATION,station,station suffix removed,2
+UNION STATION TOWARDS,UNION STATION,station,station suffix removed,9
+UNION STATION- KING,UNION STATION,station,station suffix removed,1
+UNION STATION- ST ANDR,UNION STATION,station,station suffix removed,1
+UNION STATION (TO FINC,UNION STATION (TO FINC,non-station,preserved route-span or multi-location label,1
+UNION STATION (TO KING,UNION STATION (TO KING,non-station,preserved route-span or multi-location label,7
+UNION STATION (TO ST A,UNION STATION (TO ST A,non-station,preserved route-span or multi-location label,3
+UNION STATION (TO VMC),UNION STATION (TO VMC),non-station,preserved route-span or multi-location label,1
+UNION STATION - NB TO,UNION STATION - NB TO,non-station,preserved route-span or multi-location label,1
+UNION STATION - TO KIN,UNION STATION - TO KIN,non-station,preserved route-span or multi-location label,2
+UNION STATION - TO ST,UNION STATION - TO ST,non-station,preserved route-span or multi-location label,1
+UNION STATION TO FINCH,UNION STATION TO FINCH,non-station,preserved route-span or multi-location label,1
+UNION STATION TO  KING,UNION STATION TO KING,non-station,preserved route-span or multi-location label,1
+UNION STATION TO KING,UNION STATION TO KING,non-station,preserved route-span or multi-location label,32
+UNION STATION TO ST AN,UNION STATION TO ST AN,non-station,preserved route-span or multi-location label,22
+UNION STATION TO ST. A,UNION STATION TO ST. A,non-station,preserved route-span or multi-location label,2
+UNION STATION TO VMC,UNION STATION TO VMC,non-station,preserved route-span or multi-location label,1
+UNION STATION- TO ST A,UNION STATION- TO ST A,non-station,preserved route-span or multi-location label,1
+UNION TO KING,UNION TO KING,non-station,preserved route-span or multi-location label,5
+UNION TO KING STATION,UNION TO KING STATION,non-station,preserved route-span or multi-location label,1
+UNION TO KING STATIONS,UNION TO KING STATIONS,non-station,preserved route-span or multi-location label,6
+UNION TO ST ANDREW,UNION TO ST ANDREW,non-station,preserved route-span or multi-location label,5
+UNION TO ST ANDREW PLA,UNION TO ST ANDREW PLA,non-station,preserved route-span or multi-location label,1
+UNION TO ST ANDREW STA,UNION TO ST ANDREW STA,non-station,preserved route-span or multi-location label,6
+UNION TOWARD ST ANDREW,UNION TOWARD ST ANDREW,non-station,preserved non-station location,1
+UNION TOWARDS TO KING,UNION TOWARDS TO KING,non-station,preserved route-span or multi-location label,1
+UNKNOWN LOCATION,UNKNOWN LOCATION,non-station,preserved non-station location,1
+VARIOUS LOCATIONS,VARIOUS LOCATIONS,non-station,preserved non-station location,1
+VARIOUS LOCATIONS LINE,VARIOUS LOCATIONS LINE,non-station,preserved non-station location,1
+VARIOUS STATIONS,VARIOUS STATION,station,station suffix removed,1
+VARIOUS STATIONS - SYS,VARIOUS STATION,station,station suffix removed,1
+VAUGHAN METRO CENTRE,VAUGHAN METRO CENTRE,non-station,preserved non-station location,1
+VAUGHAN METRO CENTRE S,VAUGHAN METRO CENTRE S,non-station,preserved non-station location,1
+VAUGHAN MC STATION,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,63
+VAUGHAN MC STATION  -,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VAUGHAN MC STATION (PL,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,3
+VAUGHAN MC STATION - P,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VAUGHAN MC STATION PLA,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,8
+VAUGHAN MC STATION- PL,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,2
+VMC PLATFORM # 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC PLATFORM 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,2
+VMC STATION,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,391
+VMC STATION ( PLAT 2 ),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION ( PLATFORM,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION (ENTERING),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION (LEAVING),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION (PLAT #2),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION (PLAT 1),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION (PLATFORM,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,16
+VMC STATION (PLATFORM),VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION - PLAT 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,5
+VMC STATION - PLAT 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,3
+VMC STATION - PLATFORM,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,6
+VMC STATION - TAIL 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION P2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION PL 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION PL 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,3
+VMC STATION PL2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION PLAT 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,2
+VMC STATION PLAT 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,2
+VMC STATION PLATFORM #,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,2
+VMC STATION PLATFORM 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,7
+VMC STATION PLATFORM 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,11
+VMC STATION- PLAT 1,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION- PLAT 2,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VMC STATION- PLATFORM,VAUGHAN METROPOLITAN CENTRE STATION,station,explicit override,1
+VICTORIA PARK - WARDEN,VICTORIA PARK - WARDEN,non-station,preserved non-station location,1
+VICTORIA PARK STATION,VICTORIA PARK STATION,station,station suffix removed,468
+VICTORIA PARK TO KENNE,VICTORIA PARK TO KENNE,non-station,preserved route-span or multi-location label,3
+VICTORIA PARK TO WARDE,VICTORIA PARK TO WARDE,non-station,preserved route-span or multi-location label,5
+VMC,VMC,non-station,preserved non-station location,2
+VMC PL 1,VMC PL 1,non-station,preserved non-station location,1
+VMC TO PIONEER VILLAGE,VMC TO PIONEER VILLAGE,non-station,preserved route-span or multi-location label,2
+W/O WARDEN TO E/O KENN,W/O WARDEN TO E/O KENN,non-station,preserved route-span or multi-location label,1
+WARDEN,WARDEN,non-station,preserved non-station location,2
+WARDEN STATION,WARDEN STATION,station,station suffix removed,544
+WARDEN STATION (APPROA,WARDEN STATION,station,station suffix removed,15
+WARDEN STATION (DEPART,WARDEN STATION,station,station suffix removed,2
+WARDEN STATION (ENTERI,WARDEN STATION,station,station suffix removed,5
+WARDEN STATION (IN TUN,WARDEN STATION,station,station suffix removed,1
+WARDEN STATION (LEAVIN,WARDEN STATION,station,station suffix removed,4
+WARDEN STATION LEAVING,WARDEN STATION,station,station suffix removed,1
+WARDEN STATION(APPROAC,WARDEN STATION,station,station suffix removed,1
+WARDEN STATION TO KENN,WARDEN STATION TO KENN,non-station,preserved route-span or multi-location label,1
+WARDEN TO KENNEDY,WARDEN TO KENNEDY,non-station,preserved route-span or multi-location label,3
+WARDEN TO KENNEDY STAT,WARDEN TO KENNEDY STAT,non-station,preserved route-span or multi-location label,1
+WELBECK,WELBECK,non-station,preserved non-station location,1
+WELLESLEY STATION,WELLESLEY STATION,station,station suffix removed,446
+WELLESLEY STATION (DUN,WELLESLEY STATION,station,station suffix removed,1
+WELLESLEY STATION - DU,WELLESLEY STATION,station,station suffix removed,2
+WELLSELEY STATION,WELLESLEY STATION,station,explicit override,1
+WILFRED EMERGENCY EXIT,WILFRED EMERGENCY EXIT,non-station,preserved non-station location,1
+WILSON CAR HOUSE,WILSON CAR HOUSE,non-station,preserved non-station location,2
+WILSON CARHOUSE,WILSON CARHOUSE,non-station,preserved non-station location,8
+WILSON DIVISION,WILSON DIVISION,non-station,preserved non-station location,2
+WILSON GARAGE,WILSON GARAGE,non-station,preserved non-station location,1
+WILSON HOSTLER,WILSON HOSTLER,non-station,preserved non-station location,2
+WILSON HOSTLER 2,WILSON HOSTLER 2,non-station,preserved non-station location,1
+WILSON HUSTLER ONE,WILSON HUSTLER ONE,non-station,preserved non-station location,1
+WILSON SOUTH HOSLER,WILSON SOUTH HOSLER,non-station,preserved non-station location,1
+WILSON SOUTH HOSTLER,WILSON SOUTH HOSTLER,non-station,preserved non-station location,1
+WILSO STATION,WILSON STATION,station,explicit override,1
+WILSON STATION,WILSON STATION,station,station suffix removed,620
+WILSON STATION (APPROA,WILSON STATION,station,station suffix removed,6
+WILSON STATION (DEPART,WILSON STATION,station,station suffix removed,1
+WILSON STATION (LEAVIN,WILSON STATION,station,station suffix removed,1
+WILSON STATION APPROAC,WILSON STATION,station,station suffix removed,1
+WILSON STATION(APPROAC,WILSON STATION,station,station suffix removed,1
+WILSON STATION TO SHEP,WILSON STATION TO SHEP,non-station,preserved route-span or multi-location label,1
+WILSON T & S,WILSON T & S,non-station,preserved non-station location,1
+WILSON T&S BUILDING,WILSON T&S BUILDING,non-station,preserved non-station location,1
+WILSON TRACK AND STRUC,WILSON TRACK AND STRUC,non-station,preserved non-station location,3
+WILSON TRAINING CENTRE,WILSON TRAINING CENTRE,non-station,preserved non-station location,1
+WILSON YARD,WILSON YARD,non-station,preserved non-station location,19
+WILSON YARD - NORTH HO,WILSON YARD - NORTH HO,non-station,preserved non-station location,1
+WOODBINE STATION,WOODBINE STATION,station,station suffix removed,285
+WOODBINE STATION (APPR,WOODBINE STATION,station,station suffix removed,2
+WOODBINE STATION TO BR,WOODBINE STATION TO BR,non-station,preserved route-span or multi-location label,1
+WOODBINE TO COXWELL,WOODBINE TO COXWELL,non-station,preserved route-span or multi-location label,1
+YONGE - UNIVERSITY AND,YONGE - UNIVERSITY AND,non-station,preserved non-station location,4
+YONGE - UNIVERSITY- SP,YONGE - UNIVERSITY- SP,non-station,preserved non-station location,1
+YONGE - UNIVERSITY/BLO,YONGE - UNIVERSITY/BLO,non-station,preserved non-station location,1
+YONGE -UNIVERSITY AND,YONGE -UNIVERSITY AND,non-station,preserved non-station location,4
+YONGE AND BLOOR,YONGE AND BLOOR,non-station,preserved non-station location,3
+YONGE AND UNIVERSITY S,YONGE AND UNIVERSITY S,non-station,preserved non-station location,1
+YONGE BD TO PAPE STATI,YONGE BD TO PAPE STATI,non-station,preserved route-span or multi-location label,2
+YONGE UNIVERSITTY - BL,YONGE UNIVERSITTY - BL,non-station,preserved non-station location,1
+YONGE UNIVERSITY - BLO,YONGE UNIVERSITY - BLO,non-station,preserved non-station location,2
+YONGE UNIVERSITY - SPA,YONGE UNIVERSITY - SPA,non-station,preserved non-station location,1
+YONGE UNIVERSITY AND B,YONGE UNIVERSITY AND B,non-station,preserved non-station location,8
+YONGE UNIVERSITY LINE,YONGE UNIVERSITY LINE,non-station,preserved non-station location,35
+YONGE UNIVERSITY SPADI,YONGE UNIVERSITY SPADI,non-station,preserved non-station location,3
+"YONGE UNIVERSITY, LINE","YONGE UNIVERSITY, LINE",non-station,preserved non-station location,1
+YONGE UNIVERSITY/ BLOO,YONGE UNIVERSITY/ BLOO,non-station,preserved non-station location,1
+YONGE UNIVERVISTY SUBW,YONGE UNIVERVISTY SUBW,non-station,preserved non-station location,1
+YONGE UNIVESITY LINE 1,YONGE UNIVESITY LINE 1,non-station,preserved non-station location,1
+YONGE- UNIVERSITY AND,YONGE- UNIVERSITY AND,non-station,preserved non-station location,1
+YONGE- UNIVERSTIY AND,YONGE- UNIVERSTIY AND,non-station,preserved non-station location,1
+YONGE-BLOOR,YONGE-BLOOR,non-station,preserved non-station location,1
+YONGE-DUNDAS SQUARE,YONGE-DUNDAS SQUARE,non-station,preserved non-station location,1
+YONGE-UNIVERISTY AND B,YONGE-UNIVERISTY AND B,non-station,preserved non-station location,1
+YONGE-UNIVERISTY-SPADI,YONGE-UNIVERISTY-SPADI,non-station,preserved non-station location,1
+YONGE-UNIVERSITY AND B,YONGE-UNIVERSITY AND B,non-station,preserved non-station location,321
+YONGE-UNIVERSITY-SPADI,YONGE-UNIVERSITY-SPADI,non-station,preserved non-station location,4
+YONGE-UNIVRESITY LINE,YONGE-UNIVRESITY LINE,non-station,preserved non-station location,1
+YONGE/UNIVERSITY AND B,YONGE/UNIVERSITY AND B,non-station,preserved non-station location,4
+YONGE/UNIVERSITY LINE,YONGE/UNIVERSITY LINE,non-station,preserved non-station location,1
+YORK AND ADELAIDE,YORK AND ADELAIDE,non-station,preserved non-station location,1
+YORK MILLS,YORK MILLS,non-station,preserved non-station location,1
+YORK MILLS STATION,YORK MILLS STATION,station,station suffix removed,291
+YORK MILLS STATION (AP,YORK MILLS STATION,station,station suffix removed,2
+YORK MILLS STATION (EN,YORK MILLS STATION,station,station suffix removed,2
+YORK MILLS STATION CEN,YORK MILLS STATION,station,station suffix removed,1
+YORK MILLS STATION(APP,YORK MILLS STATION,station,station suffix removed,1
+YORK MILLS TO EGLINTON,YORK MILLS TO EGLINTON,non-station,preserved route-span or multi-location label,1
+YORK MILLS TO SHEPPARD,YORK MILLS TO SHEPPARD,non-station,preserved route-span or multi-location label,1
+YORK UNIVERISTY TO PIO,YORK UNIVERISTY TO PIO,non-station,preserved route-span or multi-location label,1
+YORK UNIVERSITY LINE 1,YORK UNIVERSITY LINE 1,non-station,preserved non-station location,1
+YORK UNIVERSITY STATIO,YORK UNIVERSITY STATIO,non-station,preserved non-station location,114
+YORKDALE STATION,YORKDALE STATION,station,station suffix removed,188
+YORKDLAE STATION,YORKDALE STATION,station,explicit override,1
+YORKDALE TO LAWRENCE W,YORKDALE TO LAWRENCE W,non-station,preserved route-span or multi-location label,1
+YORKDALE TO WILSON,YORKDALE TO WILSON,non-station,preserved route-span or multi-location label,1
+YOUNG-UNIVERSITY-SPADI,YOUNG-UNIVERSITY-SPADI,non-station,preserved non-station location,1
+YOUNGE UNIVERSITY LINE,YOUNGE UNIVERSITY LINE,non-station,preserved non-station location,2
+YUS,YUS,non-station,preserved non-station location,1

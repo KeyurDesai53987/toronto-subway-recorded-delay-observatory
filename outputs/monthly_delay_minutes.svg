@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="904" viewBox="0 0 1200 904" role="img" aria-labelledby="title desc">
+<title id="title">Monthly recorded delay minutes</title><desc id="desc">Calendar trend within the fixed 2025 window.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Monthly recorded delay minutes</text>
+<text x="45" y="78" font-family="Arial" font-size="14" fill="#475569">Calendar trend within the fixed 2025 window.</text>
+<text x="372" y="134" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-01</tspan>
+</text>
+<rect x="390" y="112" width="509.5" height="34" rx="4" fill="#c2410c"/>
+<text x="908.5" y="135" font-family="Arial" font-size="14" fill="#334155">6,381.0 minutes</text>
+<text x="372" y="192" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-02</tspan>
+</text>
+<rect x="390" y="170" width="700.0" height="34" rx="4" fill="#c2410c"/>
+<text x="1099.0" y="193" font-family="Arial" font-size="14" fill="#334155">8,766.0 minutes</text>
+<text x="372" y="250" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-03</tspan>
+</text>
+<rect x="390" y="228" width="503.5" height="34" rx="4" fill="#c2410c"/>
+<text x="902.5" y="251" font-family="Arial" font-size="14" fill="#334155">6,305.0 minutes</text>
+<text x="372" y="308" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-04</tspan>
+</text>
+<rect x="390" y="286" width="483.5" height="34" rx="4" fill="#c2410c"/>
+<text x="882.5" y="309" font-family="Arial" font-size="14" fill="#334155">6,055.0 minutes</text>
+<text x="372" y="366" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-05</tspan>
+</text>
+<rect x="390" y="344" width="433.8" height="34" rx="4" fill="#c2410c"/>
+<text x="832.8" y="367" font-family="Arial" font-size="14" fill="#334155">5,432.0 minutes</text>
+<text x="372" y="424" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-06</tspan>
+</text>
+<rect x="390" y="402" width="408.6" height="34" rx="4" fill="#c2410c"/>
+<text x="807.6" y="425" font-family="Arial" font-size="14" fill="#334155">5,117.0 minutes</text>
+<text x="372" y="482" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-07</tspan>
+</text>
+<rect x="390" y="460" width="446.9" height="34" rx="4" fill="#c2410c"/>
+<text x="845.9" y="483" font-family="Arial" font-size="14" fill="#334155">5,597.0 minutes</text>
+<text x="372" y="540" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-08</tspan>
+</text>
+<rect x="390" y="518" width="409.4" height="34" rx="4" fill="#c2410c"/>
+<text x="808.4" y="541" font-family="Arial" font-size="14" fill="#334155">5,127.0 minutes</text>
+<text x="372" y="598" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-09</tspan>
+</text>
+<rect x="390" y="576" width="334.8" height="34" rx="4" fill="#c2410c"/>
+<text x="733.8" y="599" font-family="Arial" font-size="14" fill="#334155">4,193.0 minutes</text>
+<text x="372" y="656" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-10</tspan>
+</text>
+<rect x="390" y="634" width="411.2" height="34" rx="4" fill="#c2410c"/>
+<text x="810.2" y="657" font-family="Arial" font-size="14" fill="#334155">5,150.0 minutes</text>
+<text x="372" y="714" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-11</tspan>
+</text>
+<rect x="390" y="692" width="494.1" height="34" rx="4" fill="#c2410c"/>
+<text x="893.1" y="715" font-family="Arial" font-size="14" fill="#334155">6,187.0 minutes</text>
+<text x="372" y="772" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">2025-12</tspan>
+</text>
+<rect x="390" y="750" width="515.7" height="34" rx="4" fill="#c2410c"/>
+<text x="914.7" y="773" font-family="Arial" font-size="14" fill="#334155">6,458.0 minutes</text>
+<text x="45" y="876" font-family="Arial" font-size="12" fill="#64748b">Source: TTC via City of Toronto Open Data. Fixed analysis window: 2025.</text>
+</svg>

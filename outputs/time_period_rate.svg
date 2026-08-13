@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498" viewBox="0 0 1200 498" role="img" aria-labelledby="title desc">
+<title id="title">Recorded delay minutes per clock hour</title><desc id="desc">Corrects unequal bucket duration; it is not normalized by scheduled service.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="45" y="48" font-family="Arial" font-size="27" font-weight="700" fill="#0f172a">Recorded delay minutes per clock hour</text>
+<text x="45" y="78" font-family="Arial" font-size="14" fill="#475569">Corrects unequal bucket duration; it is not normalized by scheduled service.</text>
+<text x="372" y="134" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Midday (10-15)</tspan>
+</text>
+<rect x="390" y="112" width="562.5" height="34" rx="4" fill="#c2410c"/>
+<text x="961.5" y="135" font-family="Arial" font-size="14" fill="#334155">8.6 min/hour</text>
+<text x="372" y="192" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">PM peak (15-19)</tspan>
+</text>
+<rect x="390" y="170" width="700.0" height="34" rx="4" fill="#c2410c"/>
+<text x="1099.0" y="193" font-family="Arial" font-size="14" fill="#334155">10.7 min/hour</text>
+<text x="372" y="250" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Evening (19-24)</tspan>
+</text>
+<rect x="390" y="228" width="556.6" height="34" rx="4" fill="#c2410c"/>
+<text x="955.6" y="251" font-family="Arial" font-size="14" fill="#334155">8.5 min/hour</text>
+<text x="372" y="308" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">AM peak (06-10)</tspan>
+</text>
+<rect x="390" y="286" width="641.7" height="34" rx="4" fill="#c2410c"/>
+<text x="1040.7" y="309" font-family="Arial" font-size="14" fill="#334155">9.8 min/hour</text>
+<text x="372" y="366" text-anchor="end" font-family="Arial" font-size="14" fill="#1e293b">
+<tspan x="372" dy="0">Overnight (00-06)</tspan>
+</text>
+<rect x="390" y="344" width="288.8" height="34" rx="4" fill="#c2410c"/>
+<text x="687.8" y="367" font-family="Arial" font-size="14" fill="#334155">4.4 min/hour</text>
+<text x="45" y="470" font-family="Arial" font-size="12" fill="#64748b">Source: TTC via City of Toronto Open Data. Fixed analysis window: 2025.</text>
+</svg>

@@ -11,12 +11,11 @@
   "positive_delay_records": 9095,
   "zero_delay_records": 16642,
   "zero_delay_share": 0.6466177099118001,
-  "median_delay_all_records": 0,
-  "p90_delay_all_records": 7.0,
   "median_delay_positive_records": 5,
   "p90_delay_positive_records": 14.0,
   "top_10pct_positive_records_share_of_delay_minutes": 0.39431664028939634,
-  "exact_duplicate_fingerprints": 57,
+  "duplicate_fingerprint_groups": 57,
+  "excess_rows_in_duplicate_fingerprint_groups": 57,
   "unmatched_code_records": 145,
   "unmatched_codes": {
     "PUTO": 136,
@@ -24,5 +23,9 @@
     "TFPD": 1
   },
   "missing_bound_records": 9480,
-  "missing_line_records": 77
+  "missing_line_records": 77,
+  "raw_location_labels": 819,
+  "canonical_station_labels": 80,
+  "station_classified_records": 24086,
+  "non_station_location_records": 1651
 }
